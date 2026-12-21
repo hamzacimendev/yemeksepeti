@@ -68,7 +68,7 @@ const showItems = computed(() => !cart.isEmpty && isThisRestaurant.value)
           <span class="text-base font-semibold">{{ showItems ? cart.totals.total.toLocaleString('tr-TR') : 0 }} TL</span>
         </div>
         <NuxtLink to="/sepet" class="text-sm font-semibold underline underline-offset-4">Detaylar</NuxtLink>
-        <AtomsButton class="mt-3" block size="lg" to="/sepet" :disabled="!showItems || !cart.meetsMinBasket">
+        <AtomsButton class="mt-3 !h-auto min-h-12 whitespace-normal py-2 text-center" block size="lg" to="/sepet" :disabled="!showItems || !cart.meetsMinBasket">
           {{ showItems ? checkoutText : 'Ödeme ve adres bilgilerini kontrol edin.' }}
         </AtomsButton>
       </div>

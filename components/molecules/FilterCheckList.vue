@@ -28,7 +28,7 @@ function toggle(value: string, checked: boolean) {
 </script>
 
 <template>
-  <fieldset>
+  <fieldset class="min-w-0">
     <legend class="mb-3 text-sm font-semibold text-ink-strong">{{ title }}</legend>
     <MoleculesSearchBar v-if="searchable" v-model="term" size="sm" :placeholder="searchPlaceholder" class="mb-3" />
     <div class="flex flex-col gap-3">

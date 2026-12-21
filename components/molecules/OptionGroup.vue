@@ -58,7 +58,7 @@ const priceText = (p: number) => (p === 0 ? 'Ücretsiz' : `+ ${p.toLocaleString(
           <span
             class="flex h-5 w-5 shrink-0 items-center justify-center border-2 transition"
             :class="[
-              group.type === 'single' ? 'rounded-full' : 'rounded',
+              group.type === 'single' ? 'rounded-full' : 'rounded-sm',
               isSelected(o) ? 'border-ink-strong' : 'border-ink-muted',
               isSelected(o) && group.type === 'multiple' ? 'bg-ink-strong' : '',
             ]"

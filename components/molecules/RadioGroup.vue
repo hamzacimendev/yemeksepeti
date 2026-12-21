@@ -19,7 +19,7 @@ const proxy = computed<string | null>({
 </script>
 
 <template>
-  <fieldset>
+  <fieldset class="min-w-0">
     <legend v-if="title" class="mb-3 text-sm font-semibold text-ink-strong">{{ title }}</legend>
     <div class="flex flex-col gap-3">
       <AtomsRadio v-for="opt in options" :key="opt.value" v-model="proxy" :name="name" :value="opt.value" :label="opt.label" />
