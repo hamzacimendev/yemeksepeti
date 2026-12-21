@@ -1,0 +1,39 @@
+[
+  {
+    "id": "cp-1",
+    "code": "LEZZET",
+    "title": "Seçili restoranlarda geçerli 600 TL'ye 200 TL indirim",
+    "amount": 200,
+    "minBasket": 600,
+    "validUntil": "2027-07-01"
+  },
+  {
+    "id": "cp-2",
+    "code": "HOSGELDIN",
+    "title": "İlk siparişe özel 150 TL indirim",
+    "amount": 150,
+    "minBasket": 400,
+    "validUntil": "2027-07-01"
+  },
+  {
+    "id": "cp-3",
+    "code": "TATLI50",
+    "title": "Tatlı siparişlerinde 50 TL indirim",
+    "amount": 50,
+    "minBasket": 250,
+    "validUntil": "2027-03-01",
+    "restaurantSlugs": [
+      "tatlihane-1923-fatih",
+      "gelato-bianco",
+      "milfoy-pastanesi"
+    ]
+  },
+  {
+    "id": "cp-4",
+    "code": "20GELAL",
+    "title": "Gel Al siparişlerinde 100 TL indirim",
+    "amount": 100,
+    "minBasket": 300,
+    "validUntil": "2027-03-01"
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "cu-1",
+    "slug": "burger",
+    "name": "Burger",
+    "image": "/img/cuisines/burger.svg",
+    "description": "Izgara köfteli, tavuklu ve vejetaryen burgerler.",
+    "restaurantCount": 2
+  },
+  {
+    "id": "cu-2",
+    "slug": "pizza",
+    "name": "Pizza",
+    "image": "/img/cuisines/pizza.svg",
+    "description": "İnce ve kalın hamur, taş fırın pizzalar.",
+    "restaurantCount": 2
+  },
+  {
+    "id": "cu-3",
+    "slug": "doner",
+    "name": "Döner",
+    "image": "/img/cuisines/doner.svg",
+    "description": "Et ve tavuk döner, dürüm ve porsiyonlar.",
+    "restaurantCount": 3
+  },
+  {
+    "id": "cu-4",
+    "slug": "kebap-turk-mutfagi",
+    "name": "Kebap & Türk Mutfağı",
+    "image": "/img/cuisines/kebap-turk-mutfagi.svg",
+    "description": "Adana, Urfa, İskender ve ocakbaşı lezzetleri.",
+    "restaurantCount": 4
+  },
+  {
+    "id": "cu-5",
+    "slug": "tavuk",
+    "name": "Tavuk",
+    "image": "/img/cuisines/tavuk.svg",
+    "description": "Çıtır tavuk, kanat ve tavuk menüleri.",
+    "restaurantCount": 1
+  },
+  {
+    "id": "cu-6",
+    "slug": "kofte",
+    "name": "Köfte",
+    "image": "/img/cuisines/kofte.svg",
+    "description": "Izgara köfte, piyaz ve köfte ekmek.",
+    "restaurantCount": 1
+  },
+  {
+    "id": "cu-7",
+    "slug": "tost-sandvic",
+    "name": "Tost & Sandviç",
+    "image": "/img/cuisines/tost-sandvic.svg",
+    "description": "Kaşarlı tost, ayvalık tostu ve sandviçler.",
+    "restaurantCount": 1
+  },
+  {
+    "id": "cu-8",
+    "slug": "cig-kofte",
+    "name": "Çiğ Köfte",
+    "image": "/img/cuisines/cig-kofte.svg",
+    "description": "Etsiz çiğ köfte dürüm ve porsiyonları.",
+    "restaurantCount": 1
+  },
+  {
+    "id": "cu-9",
+    "slug": "pide-lahmacun",
+    "name": "Pide & Lahmacun",
+    "image": "/img/cuisines/pide-lahmacun.svg",
+    "description": "Odun fırınında pide ve lahmacun.",
+    "restaurantCount": 1
+  },
+  {
+    "id": "cu-10",
+    "slug": "tatli",
+    "name": "Tatlı",
+    "image": "/img/cuisines/tatli.svg",
+    "description": "Baklava, sütlü tatlılar ve pastalar.",
+    "restaurantCount": 3
+  },
+  {
+    "id": "cu-11",
+    "slug": "ev-yemekleri",
+    "name": "Ev Yemekleri",
+    "image": "/img/cuisines/ev-yemekleri.svg",
+    "description": "Günlük taze pişen sulu yemekler ve çorbalar.",
+    "restaurantCount": 3
+  },
+  {
+    "id": "cu-12",
+    "slug": "dunya-mutfagi",
+    "name": "Dünya Mutfağı",
+    "image": "/img/cuisines/dunya-mutfagi.svg",
+    "description": "Meksika, Uzak Doğu ve İtalyan lezzetleri.",
+    "restaurantCount": 3
+  },
+  {
+    "id": "cu-13",
+    "slug": "kahve",
+    "name": "Kahve",
+    "image": "/img/cuisines/kahve.svg",
+    "description": "Filtre kahve, espresso bazlı içecekler ve atıştırmalıklar.",
+    "restaurantCount": 1
+  },
+  {
+    "id": "cu-14",
+    "slug": "balik-deniz-urunleri",
+    "name": "Balık ve Deniz Ürünleri",
+    "image": "/img/cuisines/balik-deniz-urunleri.svg",
+    "description": "Izgara balık, midye ve deniz mahsulleri.",
+    "restaurantCount": 1
+  },
+  {
+    "id": "cu-15",
+    "slug": "kahvalti-borek",
+    "name": "Kahvaltı & Börek",
+    "image": "/img/cuisines/kahvalti-borek.svg",
+    "description": "Serpme kahvaltı, börek ve poğaça.",
+    "restaurantCount": 1
+  },
+  {
+    "id": "cu-16",
+    "slug": "dondurma",
+    "name": "Dondurma",
+    "image": "/img/cuisines/dondurma.svg",
+    "description": "Maraş usulü, gelato ve dondurmalı tatlılar.",
+    "restaurantCount": 1
+  },
+  {
+    "id": "cu-17",
+    "slug": "tantuni",
+    "name": "Tantuni",
+    "image": "/img/cuisines/tantuni.svg",
+    "description": "Mersin usulü et ve tavuk tantuni.",
+    "restaurantCount": 1
+  },
+  {
+    "id": "cu-18",
+    "slug": "pastane-firin",
+    "name": "Pastane & Fırın",
+    "image": "/img/cuisines/pastane-firin.svg",
+    "description": "Taze ekmek, kurabiye ve pastalar.",
+    "restaurantCount": 1
+  }
+]

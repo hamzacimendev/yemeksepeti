@@ -1,0 +1,86 @@
+[
+  {
+    "id": "mc-1",
+    "slug": "firsatlar",
+    "name": "Fırsatlar",
+    "image": "/img/market/firsatlar.svg",
+    "color": "#FDE7EE"
+  },
+  {
+    "id": "mc-2",
+    "slug": "meyve-sebze",
+    "name": "Meyve & Sebze",
+    "image": "/img/market/meyve-sebze.svg",
+    "color": "#EAF6E3"
+  },
+  {
+    "id": "mc-3",
+    "slug": "et-tavuk-sarkuteri",
+    "name": "Et & Tavuk & Şarküteri",
+    "image": "/img/market/et-tavuk-sarkuteri.svg",
+    "color": "#FCE7E7"
+  },
+  {
+    "id": "mc-4",
+    "slug": "su-icecek",
+    "name": "Su & İçecek",
+    "image": "/img/market/su-icecek.svg",
+    "color": "#E3F2FB"
+  },
+  {
+    "id": "mc-5",
+    "slug": "atistirmalik",
+    "name": "Atıştırmalık",
+    "image": "/img/market/atistirmalik.svg",
+    "color": "#FFF1DC"
+  },
+  {
+    "id": "mc-6",
+    "slug": "sut-urunleri",
+    "name": "Süt & Süt Ürünleri",
+    "image": "/img/market/sut-urunleri.svg",
+    "color": "#FFF8DC"
+  },
+  {
+    "id": "mc-7",
+    "slug": "kahvaltilik",
+    "name": "Kahvaltılık",
+    "image": "/img/market/kahvaltilik.svg",
+    "color": "#FFF3E0"
+  },
+  {
+    "id": "mc-8",
+    "slug": "firindan",
+    "name": "Fırından",
+    "image": "/img/market/firindan.svg",
+    "color": "#F7EBDD"
+  },
+  {
+    "id": "mc-9",
+    "slug": "dondurma",
+    "name": "Dondurma",
+    "image": "/img/market/dondurma.svg",
+    "color": "#E8F4FA"
+  },
+  {
+    "id": "mc-10",
+    "slug": "temel-gida",
+    "name": "Temel Gıda",
+    "image": "/img/market/temel-gida.svg",
+    "color": "#F3EDE4"
+  },
+  {
+    "id": "mc-11",
+    "slug": "temizlik",
+    "name": "Temizlik",
+    "image": "/img/market/temizlik.svg",
+    "color": "#E6F4F1"
+  },
+  {
+    "id": "mc-12",
+    "slug": "kisisel-bakim",
+    "name": "Kişisel Bakım",
+    "image": "/img/market/kisisel-bakim.svg",
+    "color": "#F1EAF7"
+  }
+]

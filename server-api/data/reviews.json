@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "rv-1",
+    "restaurantId": "r-1",
+    "productId": "p-4",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-12-14T22:00:00.000Z"
+  },
+  {
+    "id": "rv-2",
+    "restaurantId": "r-1",
+    "productId": "p-5",
+    "userName": "Ayşe K.",
+    "rating": 4,
+    "comment": "Sıcacık geldi, çok lezzetliydi. Kurye de çok kibardı.",
+    "createdAt": "2026-11-06T22:00:00.000Z"
+  },
+  {
+    "id": "rv-3",
+    "restaurantId": "r-1",
+    "productId": "p-1",
+    "userName": "Kaan E.",
+    "rating": 3,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-08-13T14:00:00.000Z"
+  },
+  {
+    "id": "rv-4",
+    "restaurantId": "r-1",
+    "productId": "p-9",
+    "userName": "Kaan E.",
+    "rating": 5,
+    "comment": "Beklediğimden lezzetliydi, tavsiye ederim.",
+    "createdAt": "2026-12-08T21:00:00.000Z"
+  },
+  {
+    "id": "rv-5",
+    "restaurantId": "r-2",
+    "productId": "p-26",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-07-13T11:00:00.000Z"
+  },
+  {
+    "id": "rv-6",
+    "restaurantId": "r-2",
+    "productId": "p-22",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-12-05T15:00:00.000Z"
+  },
+  {
+    "id": "rv-7",
+    "restaurantId": "r-2",
+    "productId": "p-20",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-12-07T12:00:00.000Z"
+  },
+  {
+    "id": "rv-8",
+    "restaurantId": "r-2",
+    "productId": "p-16",
+    "userName": "Derya Ç.",
+    "rating": 4,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "rv-9",
+    "restaurantId": "r-3",
+    "productId": "p-27",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-07-01T22:00:00.000Z"
+  },
+  {
+    "id": "rv-10",
+    "restaurantId": "r-3",
+    "productId": "p-39",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Porsiyonlar doyurucu, fiyatına göre gayet iyi.",
+    "createdAt": "2026-12-20T22:00:00.000Z"
+  },
+  {
+    "id": "rv-11",
+    "restaurantId": "r-3",
+    "productId": "p-38",
+    "userName": "Merve G.",
+    "rating": 3,
+    "comment": "Sıcacık geldi, çok lezzetliydi. Kurye de çok kibardı.",
+    "createdAt": "2026-10-04T14:00:00.000Z"
+  },
+  {
+    "id": "rv-12",
+    "restaurantId": "r-3",
+    "productId": "p-32",
+    "userName": "Merve G.",
+    "rating": 3,
+    "comment": "Paketleme çok özenliydi, hiçbir şey dökülmemişti.",
+    "createdAt": "2026-08-11T21:00:00.000Z"
+  },
+  {
+    "id": "rv-13",
+    "restaurantId": "r-4",
+    "productId": "p-50",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Sıcacık geldi, çok lezzetliydi. Kurye de çok kibardı.",
+    "createdAt": "2026-12-18T20:00:00.000Z"
+  },
+  {
+    "id": "rv-14",
+    "restaurantId": "r-4",
+    "productId": "p-51",
+    "userName": "Mehmet Y.",
+    "rating": 3,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-08-10T16:00:00.000Z"
+  },
+  {
+    "id": "rv-15",
+    "restaurantId": "r-4",
+    "productId": "p-47",
+    "userName": "Mehmet Y.",
+    "rating": 5,
+    "comment": "Paketleme çok özenliydi, hiçbir şey dökülmemişti.",
+    "createdAt": "2026-08-13T22:00:00.000Z"
+  },
+  {
+    "id": "rv-16",
+    "restaurantId": "r-5",
+    "productId": "p-56",
+    "userName": "Kaan E.",
+    "rating": 5,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-10-09T14:00:00.000Z"
+  },
+  {
+    "id": "rv-17",
+    "restaurantId": "r-5",
+    "productId": "p-60",
+    "userName": "Emre B.",
+    "rating": 3,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-09-06T22:00:00.000Z"
+  },
+  {
+    "id": "rv-18",
+    "restaurantId": "r-5",
+    "productId": "p-57",
+    "userName": "Elif S.",
+    "rating": 3,
+    "comment": "Sıcacık geldi, çok lezzetliydi. Kurye de çok kibardı.",
+    "createdAt": "2026-10-04T18:00:00.000Z"
+  },
+  {
+    "id": "rv-19",
+    "restaurantId": "r-6",
+    "productId": "p-64",
+    "userName": "Emre B.",
+    "rating": 3,
+    "comment": "Paketleme çok özenliydi, hiçbir şey dökülmemişti.",
+    "createdAt": "2026-11-19T13:00:00.000Z"
+  },
+  {
+    "id": "rv-20",
+    "restaurantId": "r-6",
+    "productId": "p-71",
+    "userName": "Derya Ç.",
+    "rating": 3,
+    "comment": "Porsiyonlar doyurucu, fiyatına göre gayet iyi.",
+    "createdAt": "2026-11-12T18:00:00.000Z"
+  },
+  {
+    "id": "rv-21",
+    "restaurantId": "r-6",
+    "productId": "p-67",
+    "userName": "Derya Ç.",
+    "rating": 5,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-12-20T18:00:00.000Z"
+  },
+  {
+    "id": "rv-22",
+    "restaurantId": "r-7",
+    "productId": "p-78",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Sıcacık geldi, çok lezzetliydi. Kurye de çok kibardı.",
+    "createdAt": "2026-10-15T16:00:00.000Z"
+  },
+  {
+    "id": "rv-23",
+    "restaurantId": "r-7",
+    "productId": "p-75",
+    "userName": "Emre B.",
+    "rating": 3,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-11-16T18:00:00.000Z"
+  },
+  {
+    "id": "rv-24",
+    "restaurantId": "r-7",
+    "productId": "p-77",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-12-10T18:00:00.000Z"
+  },
+  {
+    "id": "rv-25",
+    "restaurantId": "r-7",
+    "productId": "p-81",
+    "userName": "Emre B.",
+    "rating": 5,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-07-08T11:00:00.000Z"
+  },
+  {
+    "id": "rv-26",
+    "restaurantId": "r-7",
+    "productId": "p-81",
+    "userName": "Ayşe K.",
+    "rating": 3,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-12-19T17:00:00.000Z"
+  },
+  {
+    "id": "rv-27",
+    "restaurantId": "r-8",
+    "productId": "p-82",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Sıcacık geldi, çok lezzetliydi. Kurye de çok kibardı.",
+    "createdAt": "2026-09-11T15:00:00.000Z"
+  },
+  {
+    "id": "rv-28",
+    "restaurantId": "r-8",
+    "productId": "p-83",
+    "userName": "Merve G.",
+    "rating": 5,
+    "comment": "Her zamanki gibi harika, tekrar sipariş vereceğim.",
+    "createdAt": "2026-07-12T17:00:00.000Z"
+  },
+  {
+    "id": "rv-29",
+    "restaurantId": "r-8",
+    "productId": "p-90",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Porsiyonlar doyurucu, fiyatına göre gayet iyi.",
+    "createdAt": "2026-11-08T22:00:00.000Z"
+  },
+  {
+    "id": "rv-30",
+    "restaurantId": "r-9",
+    "productId": "p-95",
+    "userName": "Merve G.",
+    "rating": 3,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-08-16T22:00:00.000Z"
+  },
+  {
+    "id": "rv-31",
+    "restaurantId": "r-9",
+    "productId": "p-95",
+    "userName": "Merve G.",
+    "rating": 4,
+    "comment": "Porsiyonlar doyurucu, fiyatına göre gayet iyi.",
+    "createdAt": "2026-08-08T20:00:00.000Z"
+  },
+  {
+    "id": "rv-32",
+    "restaurantId": "r-9",
+    "productId": "p-95",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Her zamanki gibi harika, tekrar sipariş vereceğim.",
+    "createdAt": "2026-07-07T21:00:00.000Z"
+  },
+  {
+    "id": "rv-33",
+    "restaurantId": "r-9",
+    "productId": "p-95",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-07-05T17:00:00.000Z"
+  },
+  {
+    "id": "rv-34",
+    "restaurantId": "r-9",
+    "productId": "p-96",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-07-01T13:00:00.000Z"
+  },
+  {
+    "id": "rv-35",
+    "restaurantId": "r-9",
+    "productId": "p-94",
+    "userName": "Merve G.",
+    "rating": 3,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-07-14T16:00:00.000Z"
+  },
+  {
+    "id": "rv-36",
+    "restaurantId": "r-10",
+    "productId": "p-100",
+    "userName": "Onur P.",
+    "rating": 4,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-10-09T13:00:00.000Z"
+  },
+  {
+    "id": "rv-37",
+    "restaurantId": "r-10",
+    "productId": "p-102",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-08-14T13:00:00.000Z"
+  },
+  {
+    "id": "rv-38",
+    "restaurantId": "r-10",
+    "productId": "p-101",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-08-07T10:00:00.000Z"
+  },
+  {
+    "id": "rv-39",
+    "restaurantId": "r-10",
+    "productId": "p-101",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-09-14T19:00:00.000Z"
+  },
+  {
+    "id": "rv-40",
+    "restaurantId": "r-10",
+    "productId": "p-99",
+    "userName": "Derya Ç.",
+    "rating": 5,
+    "comment": "Her zamanki gibi harika, tekrar sipariş vereceğim.",
+    "createdAt": "2026-08-15T14:00:00.000Z"
+  },
+  {
+    "id": "rv-41",
+    "restaurantId": "r-11",
+    "productId": "p-108",
+    "userName": "Kaan E.",
+    "rating": 3,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-07-01T16:00:00.000Z"
+  },
+  {
+    "id": "rv-42",
+    "restaurantId": "r-11",
+    "productId": "p-113",
+    "userName": "Kaan E.",
+    "rating": 5,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-07-09T16:00:00.000Z"
+  },
+  {
+    "id": "rv-43",
+    "restaurantId": "r-11",
+    "productId": "p-110",
+    "userName": "Merve G.",
+    "rating": 5,
+    "comment": "Her zamanki gibi harika, tekrar sipariş vereceğim.",
+    "createdAt": "2026-11-16T17:00:00.000Z"
+  },
+  {
+    "id": "rv-44",
+    "restaurantId": "r-12",
+    "productId": "p-119",
+    "userName": "Mehmet Y.",
+    "rating": 3,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-07-14T13:00:00.000Z"
+  },
+  {
+    "id": "rv-45",
+    "restaurantId": "r-12",
+    "productId": "p-119",
+    "userName": "Emre B.",
+    "rating": 5,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-09-07T21:00:00.000Z"
+  },
+  {
+    "id": "rv-46",
+    "restaurantId": "r-12",
+    "productId": "p-119",
+    "userName": "Onur P.",
+    "rating": 4,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-07-03T17:00:00.000Z"
+  },
+  {
+    "id": "rv-47",
+    "restaurantId": "r-13",
+    "productId": "p-126",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-07-20T17:00:00.000Z"
+  },
+  {
+    "id": "rv-48",
+    "restaurantId": "r-13",
+    "productId": "p-128",
+    "userName": "Mehmet Y.",
+    "rating": 4,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-12-04T19:00:00.000Z"
+  },
+  {
+    "id": "rv-49",
+    "restaurantId": "r-13",
+    "productId": "p-130",
+    "userName": "Merve G.",
+    "rating": 3,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-07-14T10:00:00.000Z"
+  },
+  {
+    "id": "rv-50",
+    "restaurantId": "r-13",
+    "productId": "p-126",
+    "userName": "Derya Ç.",
+    "rating": 4,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-10-01T19:00:00.000Z"
+  },
+  {
+    "id": "rv-51",
+    "restaurantId": "r-13",
+    "productId": "p-128",
+    "userName": "Onur P.",
+    "rating": 5,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-09-18T13:00:00.000Z"
+  },
+  {
+    "id": "rv-52",
+    "restaurantId": "r-14",
+    "productId": "p-137",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-10-15T21:00:00.000Z"
+  },
+  {
+    "id": "rv-53",
+    "restaurantId": "r-14",
+    "productId": "p-137",
+    "userName": "Merve G.",
+    "rating": 3,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-10-11T15:00:00.000Z"
+  },
+  {
+    "id": "rv-54",
+    "restaurantId": "r-14",
+    "productId": "p-134",
+    "userName": "Emre B.",
+    "rating": 4,
+    "comment": "Her zamanki gibi harika, tekrar sipariş vereceğim.",
+    "createdAt": "2026-12-18T20:00:00.000Z"
+  },
+  {
+    "id": "rv-55",
+    "restaurantId": "r-15",
+    "productId": "p-143",
+    "userName": "Kaan E.",
+    "rating": 3,
+    "comment": "Sıcacık geldi, çok lezzetliydi. Kurye de çok kibardı.",
+    "createdAt": "2026-08-01T18:00:00.000Z"
+  },
+  {
+    "id": "rv-56",
+    "restaurantId": "r-15",
+    "productId": "p-146",
+    "userName": "Zeynep A.",
+    "rating": 5,
+    "comment": "Her zamanki gibi harika, tekrar sipariş vereceğim.",
+    "createdAt": "2026-08-17T20:00:00.000Z"
+  },
+  {
+    "id": "rv-57",
+    "restaurantId": "r-15",
+    "productId": "p-148",
+    "userName": "Mehmet Y.",
+    "rating": 5,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-10-03T17:00:00.000Z"
+  },
+  {
+    "id": "rv-58",
+    "restaurantId": "r-15",
+    "productId": "p-145",
+    "userName": "Ayşe K.",
+    "rating": 3,
+    "comment": "Porsiyonlar doyurucu, fiyatına göre gayet iyi.",
+    "createdAt": "2026-08-08T19:00:00.000Z"
+  },
+  {
+    "id": "rv-59",
+    "restaurantId": "r-15",
+    "productId": "p-145",
+    "userName": "Zeynep A.",
+    "rating": 5,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-10-08T17:00:00.000Z"
+  },
+  {
+    "id": "rv-60",
+    "restaurantId": "r-16",
+    "productId": "p-153",
+    "userName": "Mehmet Y.",
+    "rating": 4,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-11-18T19:00:00.000Z"
+  },
+  {
+    "id": "rv-61",
+    "restaurantId": "r-16",
+    "productId": "p-157",
+    "userName": "Kaan E.",
+    "rating": 5,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-11-12T13:00:00.000Z"
+  },
+  {
+    "id": "rv-62",
+    "restaurantId": "r-16",
+    "productId": "p-157",
+    "userName": "Kaan E.",
+    "rating": 4,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-12-01T15:00:00.000Z"
+  },
+  {
+    "id": "rv-63",
+    "restaurantId": "r-16",
+    "productId": "p-159",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-07-01T12:00:00.000Z"
+  },
+  {
+    "id": "rv-64",
+    "restaurantId": "r-16",
+    "productId": "p-159",
+    "userName": "Onur P.",
+    "rating": 5,
+    "comment": "Beklediğimden lezzetliydi, tavsiye ederim.",
+    "createdAt": "2026-12-19T17:00:00.000Z"
+  },
+  {
+    "id": "rv-65",
+    "restaurantId": "r-16",
+    "productId": "p-160",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Porsiyonlar doyurucu, fiyatına göre gayet iyi.",
+    "createdAt": "2026-09-02T19:00:00.000Z"
+  },
+  {
+    "id": "rv-66",
+    "restaurantId": "r-17",
+    "productId": "p-162",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-12-19T17:00:00.000Z"
+  },
+  {
+    "id": "rv-67",
+    "restaurantId": "r-17",
+    "productId": "p-164",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-07-16T13:00:00.000Z"
+  },
+  {
+    "id": "rv-68",
+    "restaurantId": "r-17",
+    "productId": "p-168",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-12-09T20:00:00.000Z"
+  },
+  {
+    "id": "rv-69",
+    "restaurantId": "r-17",
+    "productId": "p-165",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-10-10T14:00:00.000Z"
+  },
+  {
+    "id": "rv-70",
+    "restaurantId": "r-18",
+    "productId": "p-175",
+    "userName": "Derya Ç.",
+    "rating": 3,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-08-13T22:00:00.000Z"
+  },
+  {
+    "id": "rv-71",
+    "restaurantId": "r-18",
+    "productId": "p-178",
+    "userName": "Derya Ç.",
+    "rating": 4,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-08-18T11:00:00.000Z"
+  },
+  {
+    "id": "rv-72",
+    "restaurantId": "r-18",
+    "productId": "p-174",
+    "userName": "Ayşe K.",
+    "rating": 4,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-07-03T12:00:00.000Z"
+  },
+  {
+    "id": "rv-73",
+    "restaurantId": "r-18",
+    "productId": "p-172",
+    "userName": "Mehmet Y.",
+    "rating": 3,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-11-03T20:00:00.000Z"
+  },
+  {
+    "id": "rv-74",
+    "restaurantId": "r-19",
+    "productId": "p-186",
+    "userName": "Onur P.",
+    "rating": 5,
+    "comment": "Beklediğimden lezzetliydi, tavsiye ederim.",
+    "createdAt": "2026-10-05T14:00:00.000Z"
+  },
+  {
+    "id": "rv-75",
+    "restaurantId": "r-19",
+    "productId": "p-182",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-11-12T14:00:00.000Z"
+  },
+  {
+    "id": "rv-76",
+    "restaurantId": "r-19",
+    "productId": "p-184",
+    "userName": "Mehmet Y.",
+    "rating": 5,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-07-08T13:00:00.000Z"
+  },
+  {
+    "id": "rv-77",
+    "restaurantId": "r-19",
+    "productId": "p-187",
+    "userName": "Derya Ç.",
+    "rating": 4,
+    "comment": "Beklediğimden lezzetliydi, tavsiye ederim.",
+    "createdAt": "2026-10-11T11:00:00.000Z"
+  },
+  {
+    "id": "rv-78",
+    "restaurantId": "r-19",
+    "productId": "p-189",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Sıcacık geldi, çok lezzetliydi. Kurye de çok kibardı.",
+    "createdAt": "2026-08-11T10:00:00.000Z"
+  },
+  {
+    "id": "rv-79",
+    "restaurantId": "r-20",
+    "productId": "p-194",
+    "userName": "Mehmet Y.",
+    "rating": 4,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-08-05T16:00:00.000Z"
+  },
+  {
+    "id": "rv-80",
+    "restaurantId": "r-20",
+    "productId": "p-196",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Her zamanki gibi harika, tekrar sipariş vereceğim.",
+    "createdAt": "2026-07-02T12:00:00.000Z"
+  },
+  {
+    "id": "rv-81",
+    "restaurantId": "r-20",
+    "productId": "p-195",
+    "userName": "Ayşe K.",
+    "rating": 3,
+    "comment": "Her zamanki gibi harika, tekrar sipariş vereceğim.",
+    "createdAt": "2026-12-05T16:00:00.000Z"
+  },
+  {
+    "id": "rv-82",
+    "restaurantId": "r-21",
+    "productId": "p-201",
+    "userName": "Merve G.",
+    "rating": 4,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-09-02T13:00:00.000Z"
+  },
+  {
+    "id": "rv-83",
+    "restaurantId": "r-21",
+    "productId": "p-201",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Beklediğimden lezzetliydi, tavsiye ederim.",
+    "createdAt": "2026-08-18T14:00:00.000Z"
+  },
+  {
+    "id": "rv-84",
+    "restaurantId": "r-21",
+    "productId": "p-205",
+    "userName": "Derya Ç.",
+    "rating": 4,
+    "comment": "Beklediğimden lezzetliydi, tavsiye ederim.",
+    "createdAt": "2026-11-14T17:00:00.000Z"
+  },
+  {
+    "id": "rv-85",
+    "restaurantId": "r-22",
+    "productId": "p-208",
+    "userName": "Derya Ç.",
+    "rating": 5,
+    "comment": "Beklediğimden lezzetliydi, tavsiye ederim.",
+    "createdAt": "2026-12-16T14:00:00.000Z"
+  },
+  {
+    "id": "rv-86",
+    "restaurantId": "r-22",
+    "productId": "p-209",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Her zamanki gibi harika, tekrar sipariş vereceğim.",
+    "createdAt": "2026-10-05T16:00:00.000Z"
+  },
+  {
+    "id": "rv-87",
+    "restaurantId": "r-22",
+    "productId": "p-208",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Beklediğimden lezzetliydi, tavsiye ederim.",
+    "createdAt": "2026-12-08T10:00:00.000Z"
+  },
+  {
+    "id": "rv-88",
+    "restaurantId": "r-22",
+    "productId": "p-210",
+    "userName": "Kaan E.",
+    "rating": 3,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-09-10T20:00:00.000Z"
+  },
+  {
+    "id": "rv-89",
+    "restaurantId": "r-23",
+    "productId": "p-212",
+    "userName": "Ayşe K.",
+    "rating": 4,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-07-10T20:00:00.000Z"
+  },
+  {
+    "id": "rv-90",
+    "restaurantId": "r-23",
+    "productId": "p-214",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-07-13T18:00:00.000Z"
+  },
+  {
+    "id": "rv-91",
+    "restaurantId": "r-23",
+    "productId": "p-211",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-10-08T21:00:00.000Z"
+  },
+  {
+    "id": "rv-92",
+    "restaurantId": "r-24",
+    "productId": "p-220",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Porsiyonlar doyurucu, fiyatına göre gayet iyi.",
+    "createdAt": "2026-12-14T21:00:00.000Z"
+  },
+  {
+    "id": "rv-93",
+    "restaurantId": "r-24",
+    "productId": "p-224",
+    "userName": "Derya Ç.",
+    "rating": 5,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-11-01T11:00:00.000Z"
+  },
+  {
+    "id": "rv-94",
+    "restaurantId": "r-24",
+    "productId": "p-220",
+    "userName": "Zeynep A.",
+    "rating": 5,
+    "comment": "Her zamanki gibi harika, tekrar sipariş vereceğim.",
+    "createdAt": "2026-08-12T21:00:00.000Z"
+  },
+  {
+    "id": "rv-95",
+    "restaurantId": "r-24",
+    "productId": "p-225",
+    "userName": "Onur P.",
+    "rating": 4,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-08-10T11:00:00.000Z"
+  },
+  {
+    "id": "rv-96",
+    "restaurantId": "r-25",
+    "productId": "p-234",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-11-16T19:00:00.000Z"
+  },
+  {
+    "id": "rv-97",
+    "restaurantId": "r-25",
+    "productId": "p-230",
+    "userName": "Mehmet Y.",
+    "rating": 3,
+    "comment": "Porsiyonlar doyurucu, fiyatına göre gayet iyi.",
+    "createdAt": "2026-10-13T16:00:00.000Z"
+  },
+  {
+    "id": "rv-98",
+    "restaurantId": "r-25",
+    "productId": "p-230",
+    "userName": "Mehmet Y.",
+    "rating": 5,
+    "comment": "Porsiyonlar doyurucu, fiyatına göre gayet iyi.",
+    "createdAt": "2026-12-12T15:00:00.000Z"
+  },
+  {
+    "id": "rv-99",
+    "restaurantId": "r-26",
+    "productId": "p-239",
+    "userName": "Selin Ö.",
+    "rating": 5,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-08-06T16:00:00.000Z"
+  },
+  {
+    "id": "rv-100",
+    "restaurantId": "r-26",
+    "productId": "p-237",
+    "userName": "Onur P.",
+    "rating": 5,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-11-12T10:00:00.000Z"
+  },
+  {
+    "id": "rv-101",
+    "restaurantId": "r-26",
+    "productId": "p-239",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-12-03T14:00:00.000Z"
+  },
+  {
+    "id": "rv-102",
+    "restaurantId": "r-26",
+    "productId": "p-238",
+    "userName": "Emre B.",
+    "rating": 3,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-07-01T18:00:00.000Z"
+  },
+  {
+    "id": "rv-103",
+    "restaurantId": "r-26",
+    "productId": "p-239",
+    "userName": "Emre B.",
+    "rating": 5,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-12-14T17:00:00.000Z"
+  },
+  {
+    "id": "rv-104",
+    "restaurantId": "r-27",
+    "productId": "p-248",
+    "userName": "Merve G.",
+    "rating": 3,
+    "comment": "Fiyat performans açısından çok başarılı.",
+    "createdAt": "2026-07-10T13:00:00.000Z"
+  },
+  {
+    "id": "rv-105",
+    "restaurantId": "r-27",
+    "productId": "p-248",
+    "userName": "Elif S.",
+    "rating": 3,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-10-03T19:00:00.000Z"
+  },
+  {
+    "id": "rv-106",
+    "restaurantId": "r-28",
+    "productId": "p-251",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-07-08T20:00:00.000Z"
+  },
+  {
+    "id": "rv-107",
+    "restaurantId": "r-28",
+    "productId": "p-252",
+    "userName": "Kaan E.",
+    "rating": 3,
+    "comment": "Soslar biraz azdı, onun dışında memnunum.",
+    "createdAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+    "id": "rv-108",
+    "restaurantId": "r-29",
+    "productId": "p-255",
+    "userName": "Kaan E.",
+    "rating": 3,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-07-01T14:00:00.000Z"
+  },
+  {
+    "id": "rv-109",
+    "restaurantId": "r-29",
+    "productId": "p-255",
+    "userName": "Merve G.",
+    "rating": 3,
+    "comment": "Porsiyonlar doyurucu, fiyatına göre gayet iyi.",
+    "createdAt": "2026-10-08T18:00:00.000Z"
+  },
+  {
+    "id": "rv-110",
+    "restaurantId": "r-30",
+    "productId": "p-256",
+    "userName": "Onur P.",
+    "rating": 3,
+    "comment": "Beklediğimden lezzetliydi, tavsiye ederim.",
+    "createdAt": "2026-08-10T21:00:00.000Z"
+  },
+  {
+    "id": "rv-111",
+    "restaurantId": "r-30",
+    "productId": "p-258",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Sıcacık geldi, çok lezzetliydi. Kurye de çok kibardı.",
+    "createdAt": "2026-08-17T14:00:00.000Z"
+  },
+  {
+    "id": "rv-112",
+    "restaurantId": "r-31",
+    "productId": "p-261",
+    "userName": "Onur P.",
+    "rating": 4,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-10-15T13:00:00.000Z"
+  },
+  {
+    "id": "rv-113",
+    "restaurantId": "r-31",
+    "productId": "p-260",
+    "userName": "Onur P.",
+    "rating": 5,
+    "comment": "Porsiyonlar doyurucu, fiyatına göre gayet iyi.",
+    "createdAt": "2026-07-11T15:00:00.000Z"
+  },
+  {
+    "id": "rv-114",
+    "restaurantId": "r-32",
+    "productId": "p-265",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Beklediğimden lezzetliydi, tavsiye ederim.",
+    "createdAt": "2026-09-08T20:00:00.000Z"
+  },
+  {
+    "id": "rv-115",
+    "restaurantId": "r-32",
+    "productId": "p-265",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Ürün soğuk geldi, biraz hayal kırıklığı oldu.",
+    "createdAt": "2026-07-08T12:00:00.000Z"
+  },
+  {
+    "id": "rv-116",
+    "restaurantId": "r-33",
+    "productId": "p-267",
+    "userName": "Emre B.",
+    "rating": 5,
+    "comment": "Her zamanki gibi harika, tekrar sipariş vereceğim.",
+    "createdAt": "2026-11-07T12:00:00.000Z"
+  },
+  {
+    "id": "rv-117",
+    "restaurantId": "r-33",
+    "productId": "p-266",
+    "userName": "Onur P.",
+    "rating": 3,
+    "comment": "Hızlı teslimat, sıcak yemek. Teşekkürler!",
+    "createdAt": "2026-10-06T12:00:00.000Z"
+  },
+  {
+    "id": "rv-118",
+    "restaurantId": "r-34",
+    "productId": "p-270",
+    "userName": "Derya Ç.",
+    "rating": 3,
+    "comment": "Teslimat biraz gecikti ama yemek güzeldi.",
+    "createdAt": "2026-07-06T12:00:00.000Z"
+  },
+  {
+    "id": "rv-119",
+    "restaurantId": "r-34",
+    "productId": "p-269",
+    "userName": "Mehmet Y.",
+    "rating": 5,
+    "comment": "Sıcacık geldi, çok lezzetliydi. Kurye de çok kibardı.",
+    "createdAt": "2026-09-02T20:00:00.000Z"
+  }
+]

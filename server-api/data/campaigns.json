@@ -1,0 +1,149 @@
+[
+  {
+    "id": "cmp-1",
+    "slug": "25-yil-firsati",
+    "title": "25. Yıl Fırsatı",
+    "subtitle": "600 TL ve üzeri siparişte 200 TL indirim",
+    "description": "600 TL ve üzeri siparişte 200 TL indirim. Kampanya, katılımcı restoranlarda stoklarla ve kampanya süresiyle sınırlıdır.",
+    "image": "/img/campaigns/25-yil-firsati.svg",
+    "color": "#EA004B",
+    "discountText": "₺150 ₺200 ₺250",
+    "code": "LEZZET",
+    "minBasket": 600,
+    "validUntil": "2027-01-31",
+    "terms": [
+      "Kampanya yalnızca katılımcı restoranlarda geçerlidir.",
+      "Minimum sepet tutarı 600 TL'dir.",
+      "Diğer kampanyalarla birleştirilemez.",
+      "Yemeksepeti Klon kampanya koşullarını değiştirme hakkını saklı tutar."
+    ],
+    "mode": "delivery"
+  },
+  {
+    "id": "cmp-2",
+    "slug": "tum-urunlerde-indirim",
+    "title": "Tüm Ürünlerde",
+    "subtitle": "Seçili restoranlarda tüm ürünlerde %30 a varan indirim",
+    "description": "Seçili restoranlarda tüm ürünlerde %30 a varan indirim. Kampanya, katılımcı restoranlarda stoklarla ve kampanya süresiyle sınırlıdır.",
+    "image": "/img/campaigns/tum-urunlerde-indirim.svg",
+    "color": "#F0386B",
+    "discountText": "%20 %25 %30",
+    "validUntil": "2027-01-31",
+    "terms": [
+      "Kampanya yalnızca katılımcı restoranlarda geçerlidir.",
+      "Minimum sepet tutarı restorana göre değişir.",
+      "Diğer kampanyalarla birleştirilemez.",
+      "Yemeksepeti Klon kampanya koşullarını değiştirme hakkını saklı tutar."
+    ],
+    "mode": "delivery"
+  },
+  {
+    "id": "cmp-3",
+    "slug": "pizza-ikili-firsat",
+    "title": "2 Orta Boy Pizza",
+    "subtitle": "İkinci pizza neredeyse bedava",
+    "description": "İkinci pizza neredeyse bedava. Kampanya, katılımcı restoranlarda stoklarla ve kampanya süresiyle sınırlıdır.",
+    "image": "/img/campaigns/pizza-ikili-firsat.svg",
+    "color": "#C2185B",
+    "discountText": "₺440",
+    "validUntil": "2027-01-31",
+    "terms": [
+      "Kampanya yalnızca katılımcı restoranlarda geçerlidir.",
+      "Minimum sepet tutarı restorana göre değişir.",
+      "Diğer kampanyalarla birleştirilemez.",
+      "Yemeksepeti Klon kampanya koşullarını değiştirme hakkını saklı tutar."
+    ],
+    "mode": "all"
+  },
+  {
+    "id": "cmp-4",
+    "slug": "firsat-menuleri",
+    "title": "Fırsat Menülerinde",
+    "subtitle": "İçecekli menülerde %30 a varan indirim",
+    "description": "İçecekli menülerde %30 a varan indirim. Kampanya, katılımcı restoranlarda stoklarla ve kampanya süresiyle sınırlıdır.",
+    "image": "/img/campaigns/firsat-menuleri.svg",
+    "color": "#D81B60",
+    "discountText": "%10 %20 %30",
+    "validUntil": "2027-01-31",
+    "terms": [
+      "Kampanya yalnızca katılımcı restoranlarda geçerlidir.",
+      "Minimum sepet tutarı restorana göre değişir.",
+      "Diğer kampanyalarla birleştirilemez.",
+      "Yemeksepeti Klon kampanya koşullarını değiştirme hakkını saklı tutar."
+    ],
+    "mode": "delivery"
+  },
+  {
+    "id": "cmp-5",
+    "slug": "yilbasi-lezzetleri",
+    "title": "Yılbaşı Lezzetleri",
+    "subtitle": "Yeni yıla özel menüler",
+    "description": "Yeni yıla özel menüler. Kampanya, katılımcı restoranlarda stoklarla ve kampanya süresiyle sınırlıdır.",
+    "image": "/img/campaigns/yilbasi-lezzetleri.svg",
+    "color": "#B0003A",
+    "discountText": "%15",
+    "validUntil": "2027-01-31",
+    "terms": [
+      "Kampanya yalnızca katılımcı restoranlarda geçerlidir.",
+      "Minimum sepet tutarı restorana göre değişir.",
+      "Diğer kampanyalarla birleştirilemez.",
+      "Yemeksepeti Klon kampanya koşullarını değiştirme hakkını saklı tutar."
+    ],
+    "mode": "all"
+  },
+  {
+    "id": "cmp-6",
+    "slug": "dondurma-menuleri",
+    "title": "Dondurmalı Menüler",
+    "subtitle": "Dondurma eklenen menülerde indirim",
+    "description": "Dondurma eklenen menülerde indirim. Kampanya, katılımcı restoranlarda stoklarla ve kampanya süresiyle sınırlıdır.",
+    "image": "/img/campaigns/dondurma-menuleri.svg",
+    "color": "#FF4081",
+    "discountText": "%10 %15 %20",
+    "validUntil": "2027-01-31",
+    "terms": [
+      "Kampanya yalnızca katılımcı restoranlarda geçerlidir.",
+      "Minimum sepet tutarı restorana göre değişir.",
+      "Diğer kampanyalarla birleştirilemez.",
+      "Yemeksepeti Klon kampanya koşullarını değiştirme hakkını saklı tutar."
+    ],
+    "mode": "delivery"
+  },
+  {
+    "id": "cmp-7",
+    "slug": "gel-al-20",
+    "title": "Gel Al İndirimi",
+    "subtitle": "Gel Al siparişlerinde 20GELAL kuponuyla %20 indirim",
+    "description": "Gel Al siparişlerinde 20GELAL kuponuyla %20 indirim. Kampanya, katılımcı restoranlarda stoklarla ve kampanya süresiyle sınırlıdır.",
+    "image": "/img/campaigns/gel-al-20.svg",
+    "color": "#E91E63",
+    "discountText": "%20",
+    "code": "20GELAL",
+    "validUntil": "2027-01-31",
+    "terms": [
+      "Kampanya yalnızca katılımcı restoranlarda geçerlidir.",
+      "Minimum sepet tutarı restorana göre değişir.",
+      "Diğer kampanyalarla birleştirilemez.",
+      "Yemeksepeti Klon kampanya koşullarını değiştirme hakkını saklı tutar."
+    ],
+    "mode": "pickup"
+  },
+  {
+    "id": "cmp-8",
+    "slug": "ilk-siparis-ucretsiz-teslimat",
+    "title": "İlk Sipariş",
+    "subtitle": "İlk siparişinizde teslimat ücretsiz",
+    "description": "İlk siparişinizde teslimat ücretsiz. Kampanya, katılımcı restoranlarda stoklarla ve kampanya süresiyle sınırlıdır.",
+    "image": "/img/campaigns/ilk-siparis-ucretsiz-teslimat.svg",
+    "color": "#AD1457",
+    "discountText": "Ücretsiz",
+    "validUntil": "2027-01-31",
+    "terms": [
+      "Kampanya yalnızca katılımcı restoranlarda geçerlidir.",
+      "Minimum sepet tutarı restorana göre değişir.",
+      "Diğer kampanyalarla birleştirilemez.",
+      "Yemeksepeti Klon kampanya koşullarını değiştirme hakkını saklı tutar."
+    ],
+    "mode": "delivery"
+  }
+]

@@ -1,0 +1,407 @@
+[
+  {
+    "slug": "adana",
+    "name": "Adana",
+    "popular": false
+  },
+  {
+    "slug": "adiyaman",
+    "name": "Adıyaman",
+    "popular": false
+  },
+  {
+    "slug": "afyonkarahisar",
+    "name": "Afyonkarahisar",
+    "popular": false
+  },
+  {
+    "slug": "agri",
+    "name": "Ağrı",
+    "popular": false
+  },
+  {
+    "slug": "amasya",
+    "name": "Amasya",
+    "popular": false
+  },
+  {
+    "slug": "ankara",
+    "name": "Ankara",
+    "popular": true
+  },
+  {
+    "slug": "antalya",
+    "name": "Antalya",
+    "popular": true
+  },
+  {
+    "slug": "artvin",
+    "name": "Artvin",
+    "popular": false
+  },
+  {
+    "slug": "aydin",
+    "name": "Aydın",
+    "popular": false
+  },
+  {
+    "slug": "balikesir",
+    "name": "Balıkesir",
+    "popular": false
+  },
+  {
+    "slug": "bilecik",
+    "name": "Bilecik",
+    "popular": false
+  },
+  {
+    "slug": "bingol",
+    "name": "Bingöl",
+    "popular": false
+  },
+  {
+    "slug": "bitlis",
+    "name": "Bitlis",
+    "popular": false
+  },
+  {
+    "slug": "bolu",
+    "name": "Bolu",
+    "popular": false
+  },
+  {
+    "slug": "burdur",
+    "name": "Burdur",
+    "popular": false
+  },
+  {
+    "slug": "bursa",
+    "name": "Bursa",
+    "popular": true
+  },
+  {
+    "slug": "canakkale",
+    "name": "Çanakkale",
+    "popular": false
+  },
+  {
+    "slug": "cankiri",
+    "name": "Çankırı",
+    "popular": false
+  },
+  {
+    "slug": "corum",
+    "name": "Çorum",
+    "popular": false
+  },
+  {
+    "slug": "denizli",
+    "name": "Denizli",
+    "popular": false
+  },
+  {
+    "slug": "diyarbakir",
+    "name": "Diyarbakır",
+    "popular": false
+  },
+  {
+    "slug": "edirne",
+    "name": "Edirne",
+    "popular": false
+  },
+  {
+    "slug": "elazig",
+    "name": "Elazığ",
+    "popular": false
+  },
+  {
+    "slug": "erzincan",
+    "name": "Erzincan",
+    "popular": false
+  },
+  {
+    "slug": "erzurum",
+    "name": "Erzurum",
+    "popular": false
+  },
+  {
+    "slug": "eskisehir",
+    "name": "Eskişehir",
+    "popular": false
+  },
+  {
+    "slug": "gaziantep",
+    "name": "Gaziantep",
+    "popular": false
+  },
+  {
+    "slug": "giresun",
+    "name": "Giresun",
+    "popular": false
+  },
+  {
+    "slug": "gumushane",
+    "name": "Gümüşhane",
+    "popular": false
+  },
+  {
+    "slug": "hakkari",
+    "name": "Hakkari",
+    "popular": false
+  },
+  {
+    "slug": "hatay",
+    "name": "Hatay",
+    "popular": false
+  },
+  {
+    "slug": "isparta",
+    "name": "Isparta",
+    "popular": false
+  },
+  {
+    "slug": "mersin",
+    "name": "Mersin",
+    "popular": false
+  },
+  {
+    "slug": "istanbul",
+    "name": "İstanbul",
+    "popular": true
+  },
+  {
+    "slug": "izmir",
+    "name": "İzmir",
+    "popular": true
+  },
+  {
+    "slug": "kars",
+    "name": "Kars",
+    "popular": false
+  },
+  {
+    "slug": "kastamonu",
+    "name": "Kastamonu",
+    "popular": false
+  },
+  {
+    "slug": "kayseri",
+    "name": "Kayseri",
+    "popular": false
+  },
+  {
+    "slug": "kirklareli",
+    "name": "Kırklareli",
+    "popular": false
+  },
+  {
+    "slug": "kirsehir",
+    "name": "Kırşehir",
+    "popular": false
+  },
+  {
+    "slug": "kocaeli",
+    "name": "Kocaeli",
+    "popular": false
+  },
+  {
+    "slug": "konya",
+    "name": "Konya",
+    "popular": false
+  },
+  {
+    "slug": "kutahya",
+    "name": "Kütahya",
+    "popular": false
+  },
+  {
+    "slug": "malatya",
+    "name": "Malatya",
+    "popular": false
+  },
+  {
+    "slug": "manisa",
+    "name": "Manisa",
+    "popular": false
+  },
+  {
+    "slug": "kahramanmaras",
+    "name": "Kahramanmaraş",
+    "popular": false
+  },
+  {
+    "slug": "mardin",
+    "name": "Mardin",
+    "popular": false
+  },
+  {
+    "slug": "mugla",
+    "name": "Muğla",
+    "popular": false
+  },
+  {
+    "slug": "mus",
+    "name": "Muş",
+    "popular": false
+  },
+  {
+    "slug": "nevsehir",
+    "name": "Nevşehir",
+    "popular": false
+  },
+  {
+    "slug": "nigde",
+    "name": "Niğde",
+    "popular": false
+  },
+  {
+    "slug": "ordu",
+    "name": "Ordu",
+    "popular": false
+  },
+  {
+    "slug": "rize",
+    "name": "Rize",
+    "popular": false
+  },
+  {
+    "slug": "sakarya",
+    "name": "Sakarya",
+    "popular": false
+  },
+  {
+    "slug": "samsun",
+    "name": "Samsun",
+    "popular": false
+  },
+  {
+    "slug": "siirt",
+    "name": "Siirt",
+    "popular": false
+  },
+  {
+    "slug": "sinop",
+    "name": "Sinop",
+    "popular": false
+  },
+  {
+    "slug": "sivas",
+    "name": "Sivas",
+    "popular": false
+  },
+  {
+    "slug": "tekirdag",
+    "name": "Tekirdağ",
+    "popular": false
+  },
+  {
+    "slug": "tokat",
+    "name": "Tokat",
+    "popular": false
+  },
+  {
+    "slug": "trabzon",
+    "name": "Trabzon",
+    "popular": false
+  },
+  {
+    "slug": "tunceli",
+    "name": "Tunceli",
+    "popular": false
+  },
+  {
+    "slug": "sanliurfa",
+    "name": "Şanlıurfa",
+    "popular": false
+  },
+  {
+    "slug": "usak",
+    "name": "Uşak",
+    "popular": false
+  },
+  {
+    "slug": "van",
+    "name": "Van",
+    "popular": false
+  },
+  {
+    "slug": "yozgat",
+    "name": "Yozgat",
+    "popular": false
+  },
+  {
+    "slug": "zonguldak",
+    "name": "Zonguldak",
+    "popular": false
+  },
+  {
+    "slug": "aksaray",
+    "name": "Aksaray",
+    "popular": false
+  },
+  {
+    "slug": "bayburt",
+    "name": "Bayburt",
+    "popular": false
+  },
+  {
+    "slug": "karaman",
+    "name": "Karaman",
+    "popular": false
+  },
+  {
+    "slug": "kirikkale",
+    "name": "Kırıkkale",
+    "popular": false
+  },
+  {
+    "slug": "batman",
+    "name": "Batman",
+    "popular": false
+  },
+  {
+    "slug": "sirnak",
+    "name": "Şırnak",
+    "popular": false
+  },
+  {
+    "slug": "bartin",
+    "name": "Bartın",
+    "popular": false
+  },
+  {
+    "slug": "ardahan",
+    "name": "Ardahan",
+    "popular": false
+  },
+  {
+    "slug": "igdir",
+    "name": "Iğdır",
+    "popular": false
+  },
+  {
+    "slug": "yalova",
+    "name": "Yalova",
+    "popular": false
+  },
+  {
+    "slug": "karabuk",
+    "name": "Karabük",
+    "popular": false
+  },
+  {
+    "slug": "kilis",
+    "name": "Kilis",
+    "popular": false
+  },
+  {
+    "slug": "osmaniye",
+    "name": "Osmaniye",
+    "popular": false
+  },
+  {
+    "slug": "duzce",
+    "name": "Düzce",
+    "popular": false
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "bn-1",
+    "placement": "home-hero",
+    "title": "İlk siparişinizde ücretsiz teslimat için kaydolun",
+    "ctaText": "Üye ol",
+    "ctaLink": "/kayit",
+    "image": "🛍️",
+    "color": "#FDF2F5"
+  },
+  {
+    "id": "bn-2",
+    "placement": "home-app",
+    "title": "Size özel kampanyalar ve çok daha fazlası",
+    "subtitle": "Yemekten market ürünlerine ve fazlasına özel fırsatlar",
+    "ctaText": "Mobil uygulamamız ile",
+    "image": "📱",
+    "color": "#FDF2F5"
+  },
+  {
+    "id": "bn-3",
+    "placement": "market-hero",
+    "title": "Düşünmeden Al",
+    "subtitle": "Haftanın fırsat ürünleri",
+    "ctaText": "Ürünlere git",
+    "ctaLink": "/market?kategori=firsatlar",
+    "image": "🛒",
+    "color": "#EA004B"
+  },
+  {
+    "id": "bn-4",
+    "placement": "market-hero",
+    "title": "Yeni Yılda Ferahlığı Yakala!",
+    "subtitle": "İçeceklerde kış indirimi",
+    "ctaText": "Ürünler için tıkla",
+    "ctaLink": "/market?kategori=su-icecek",
+    "image": "🎄",
+    "color": "#0F3D2E"
+  },
+  {
+    "id": "bn-5",
+    "placement": "market-hero",
+    "title": "Bahçeden Taze",
+    "subtitle": "Meyve ve sebzede %25 e varan indirim",
+    "ctaText": "Keşfet",
+    "ctaLink": "/market?kategori=meyve-sebze",
+    "image": "🥬",
+    "color": "#2E7D32"
+  },
+  {
+    "id": "bn-6",
+    "placement": "market-promo",
+    "title": "Atıştırmalıklarda fırsatlar",
+    "ctaLink": "/market?kategori=atistirmalik",
+    "image": "🍿",
+    "color": "#D9F2EE"
+  },
+  {
+    "id": "bn-7",
+    "placement": "market-promo",
+    "title": "Aralık Özel",
+    "subtitle": "İçeceklerde kış indirimi",
+    "ctaLink": "/market?kategori=su-icecek",
+    "image": "🥤",
+    "color": "#F3F0FA"
+  }
+]

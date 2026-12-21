@@ -1,0 +1,694 @@
+[
+  {
+    "id": "s-1",
+    "restaurantId": "r-1",
+    "title": "Fırsat Menüleri",
+    "description": "Sipariş notuna yazılan sos istekleri dikkate alınamamaktadır. Dilediğiniz sosu soslar menüsünden seçebilirsiniz.",
+    "order": 1
+  },
+  {
+    "id": "s-2",
+    "restaurantId": "r-1",
+    "title": "Burgerler",
+    "order": 2
+  },
+  {
+    "id": "s-3",
+    "restaurantId": "r-1",
+    "title": "Yan Ürünler",
+    "order": 3
+  },
+  {
+    "id": "s-4",
+    "restaurantId": "r-1",
+    "title": "Tatlılar",
+    "order": 4
+  },
+  {
+    "id": "s-5",
+    "restaurantId": "r-1",
+    "title": "İçecekler",
+    "order": 5
+  },
+  {
+    "id": "s-6",
+    "restaurantId": "r-2",
+    "title": "Fırsat Menüleri",
+    "description": "Sipariş notuna yazılan sos istekleri dikkate alınamamaktadır. Dilediğiniz sosu soslar menüsünden seçebilirsiniz.",
+    "order": 1
+  },
+  {
+    "id": "s-7",
+    "restaurantId": "r-2",
+    "title": "Burgerler",
+    "order": 2
+  },
+  {
+    "id": "s-8",
+    "restaurantId": "r-2",
+    "title": "Yan Ürünler",
+    "order": 3
+  },
+  {
+    "id": "s-9",
+    "restaurantId": "r-2",
+    "title": "Tatlılar",
+    "order": 4
+  },
+  {
+    "id": "s-10",
+    "restaurantId": "r-2",
+    "title": "İçecekler",
+    "order": 5
+  },
+  {
+    "id": "s-11",
+    "restaurantId": "r-3",
+    "title": "1-2 Kişilik Fırsatlar",
+    "order": 1
+  },
+  {
+    "id": "s-12",
+    "restaurantId": "r-3",
+    "title": "3-4 Kişilik Fırsatlar",
+    "order": 2
+  },
+  {
+    "id": "s-13",
+    "restaurantId": "r-3",
+    "title": "Pizzalar",
+    "order": 3
+  },
+  {
+    "id": "s-14",
+    "restaurantId": "r-3",
+    "title": "Yan Ürünler",
+    "order": 4
+  },
+  {
+    "id": "s-15",
+    "restaurantId": "r-3",
+    "title": "İçecekler",
+    "order": 5
+  },
+  {
+    "id": "s-16",
+    "restaurantId": "r-4",
+    "title": "1-2 Kişilik Fırsatlar",
+    "order": 1
+  },
+  {
+    "id": "s-17",
+    "restaurantId": "r-4",
+    "title": "3-4 Kişilik Fırsatlar",
+    "order": 2
+  },
+  {
+    "id": "s-18",
+    "restaurantId": "r-4",
+    "title": "Pizzalar",
+    "order": 3
+  },
+  {
+    "id": "s-19",
+    "restaurantId": "r-4",
+    "title": "Yan Ürünler",
+    "order": 4
+  },
+  {
+    "id": "s-20",
+    "restaurantId": "r-4",
+    "title": "İçecekler",
+    "order": 5
+  },
+  {
+    "id": "s-21",
+    "restaurantId": "r-5",
+    "title": "Dürümler",
+    "order": 1
+  },
+  {
+    "id": "s-22",
+    "restaurantId": "r-5",
+    "title": "Porsiyonlar",
+    "order": 2
+  },
+  {
+    "id": "s-23",
+    "restaurantId": "r-5",
+    "title": "Menüler",
+    "order": 3
+  },
+  {
+    "id": "s-24",
+    "restaurantId": "r-5",
+    "title": "İçecekler",
+    "order": 4
+  },
+  {
+    "id": "s-25",
+    "restaurantId": "r-6",
+    "title": "Dürümler",
+    "order": 1
+  },
+  {
+    "id": "s-26",
+    "restaurantId": "r-6",
+    "title": "Porsiyonlar",
+    "order": 2
+  },
+  {
+    "id": "s-27",
+    "restaurantId": "r-6",
+    "title": "Menüler",
+    "order": 3
+  },
+  {
+    "id": "s-28",
+    "restaurantId": "r-6",
+    "title": "İçecekler",
+    "order": 4
+  },
+  {
+    "id": "s-29",
+    "restaurantId": "r-7",
+    "title": "Kovalar",
+    "order": 1
+  },
+  {
+    "id": "s-30",
+    "restaurantId": "r-7",
+    "title": "Menüler",
+    "order": 2
+  },
+  {
+    "id": "s-31",
+    "restaurantId": "r-7",
+    "title": "İçecekler",
+    "order": 3
+  },
+  {
+    "id": "s-32",
+    "restaurantId": "r-8",
+    "title": "Köfteler",
+    "order": 1
+  },
+  {
+    "id": "s-33",
+    "restaurantId": "r-8",
+    "title": "Yan Ürünler",
+    "order": 2
+  },
+  {
+    "id": "s-34",
+    "restaurantId": "r-8",
+    "title": "Tatlılar",
+    "order": 3
+  },
+  {
+    "id": "s-35",
+    "restaurantId": "r-8",
+    "title": "İçecekler",
+    "order": 4
+  },
+  {
+    "id": "s-36",
+    "restaurantId": "r-9",
+    "title": "Sütlü Tatlılar",
+    "order": 1
+  },
+  {
+    "id": "s-37",
+    "restaurantId": "r-9",
+    "title": "Şerbetli Tatlılar",
+    "order": 2
+  },
+  {
+    "id": "s-38",
+    "restaurantId": "r-9",
+    "title": "Pastalar",
+    "order": 3
+  },
+  {
+    "id": "s-39",
+    "restaurantId": "r-10",
+    "title": "Lahmacunlar",
+    "order": 1
+  },
+  {
+    "id": "s-40",
+    "restaurantId": "r-10",
+    "title": "Pideler",
+    "order": 2
+  },
+  {
+    "id": "s-41",
+    "restaurantId": "r-10",
+    "title": "İçecekler",
+    "order": 3
+  },
+  {
+    "id": "s-42",
+    "restaurantId": "r-11",
+    "title": "Sıcak Kahveler",
+    "order": 1
+  },
+  {
+    "id": "s-43",
+    "restaurantId": "r-11",
+    "title": "Soğuk Kahveler",
+    "order": 2
+  },
+  {
+    "id": "s-44",
+    "restaurantId": "r-11",
+    "title": "Atıştırmalıklar",
+    "order": 3
+  },
+  {
+    "id": "s-45",
+    "restaurantId": "r-12",
+    "title": "Günün Menüsü",
+    "order": 1
+  },
+  {
+    "id": "s-46",
+    "restaurantId": "r-12",
+    "title": "Çorbalar",
+    "order": 2
+  },
+  {
+    "id": "s-47",
+    "restaurantId": "r-12",
+    "title": "Mantı & Hamur İşi",
+    "order": 3
+  },
+  {
+    "id": "s-48",
+    "restaurantId": "r-12",
+    "title": "İçecekler",
+    "order": 4
+  },
+  {
+    "id": "s-49",
+    "restaurantId": "r-13",
+    "title": "Günün Menüsü",
+    "order": 1
+  },
+  {
+    "id": "s-50",
+    "restaurantId": "r-13",
+    "title": "Çorbalar",
+    "order": 2
+  },
+  {
+    "id": "s-51",
+    "restaurantId": "r-13",
+    "title": "Mantı & Hamur İşi",
+    "order": 3
+  },
+  {
+    "id": "s-52",
+    "restaurantId": "r-13",
+    "title": "İçecekler",
+    "order": 4
+  },
+  {
+    "id": "s-53",
+    "restaurantId": "r-14",
+    "title": "Tantuniler",
+    "order": 1
+  },
+  {
+    "id": "s-54",
+    "restaurantId": "r-14",
+    "title": "Porsiyonlar",
+    "order": 2
+  },
+  {
+    "id": "s-55",
+    "restaurantId": "r-14",
+    "title": "İçecekler",
+    "order": 3
+  },
+  {
+    "id": "s-56",
+    "restaurantId": "r-15",
+    "title": "Kebaplar",
+    "order": 1
+  },
+  {
+    "id": "s-57",
+    "restaurantId": "r-15",
+    "title": "Pide & Lahmacun",
+    "order": 2
+  },
+  {
+    "id": "s-58",
+    "restaurantId": "r-15",
+    "title": "Tatlılar",
+    "order": 3
+  },
+  {
+    "id": "s-59",
+    "restaurantId": "r-15",
+    "title": "İçecekler",
+    "order": 4
+  },
+  {
+    "id": "s-60",
+    "restaurantId": "r-16",
+    "title": "Balıklar",
+    "order": 1
+  },
+  {
+    "id": "s-61",
+    "restaurantId": "r-16",
+    "title": "Meze & Deniz Mahsulleri",
+    "order": 2
+  },
+  {
+    "id": "s-62",
+    "restaurantId": "r-16",
+    "title": "İçecekler",
+    "order": 3
+  },
+  {
+    "id": "s-63",
+    "restaurantId": "r-17",
+    "title": "Tacolar",
+    "order": 1
+  },
+  {
+    "id": "s-64",
+    "restaurantId": "r-17",
+    "title": "Uzak Doğu",
+    "order": 2
+  },
+  {
+    "id": "s-65",
+    "restaurantId": "r-17",
+    "title": "Kumpir",
+    "order": 3
+  },
+  {
+    "id": "s-66",
+    "restaurantId": "r-17",
+    "title": "İçecekler",
+    "order": 4
+  },
+  {
+    "id": "s-67",
+    "restaurantId": "r-18",
+    "title": "Tacolar",
+    "order": 1
+  },
+  {
+    "id": "s-68",
+    "restaurantId": "r-18",
+    "title": "Uzak Doğu",
+    "order": 2
+  },
+  {
+    "id": "s-69",
+    "restaurantId": "r-18",
+    "title": "Kumpir",
+    "order": 3
+  },
+  {
+    "id": "s-70",
+    "restaurantId": "r-18",
+    "title": "İçecekler",
+    "order": 4
+  },
+  {
+    "id": "s-71",
+    "restaurantId": "r-19",
+    "title": "Dürümler",
+    "order": 1
+  },
+  {
+    "id": "s-72",
+    "restaurantId": "r-19",
+    "title": "Porsiyonlar",
+    "order": 2
+  },
+  {
+    "id": "s-73",
+    "restaurantId": "r-19",
+    "title": "İçecekler",
+    "order": 3
+  },
+  {
+    "id": "s-74",
+    "restaurantId": "r-20",
+    "title": "Kahvaltılar",
+    "order": 1
+  },
+  {
+    "id": "s-75",
+    "restaurantId": "r-20",
+    "title": "Börekler",
+    "order": 2
+  },
+  {
+    "id": "s-76",
+    "restaurantId": "r-20",
+    "title": "İçecekler",
+    "order": 3
+  },
+  {
+    "id": "s-77",
+    "restaurantId": "r-21",
+    "title": "Tostlar",
+    "order": 1
+  },
+  {
+    "id": "s-78",
+    "restaurantId": "r-21",
+    "title": "Sandviçler",
+    "order": 2
+  },
+  {
+    "id": "s-79",
+    "restaurantId": "r-21",
+    "title": "İçecekler",
+    "order": 3
+  },
+  {
+    "id": "s-80",
+    "restaurantId": "r-22",
+    "title": "Dondurmalar",
+    "order": 1
+  },
+  {
+    "id": "s-81",
+    "restaurantId": "r-23",
+    "title": "Pastalar",
+    "order": 1
+  },
+  {
+    "id": "s-82",
+    "restaurantId": "r-23",
+    "title": "Fırından",
+    "order": 2
+  },
+  {
+    "id": "s-83",
+    "restaurantId": "r-24",
+    "title": "Tacolar",
+    "order": 1
+  },
+  {
+    "id": "s-84",
+    "restaurantId": "r-24",
+    "title": "Uzak Doğu",
+    "order": 2
+  },
+  {
+    "id": "s-85",
+    "restaurantId": "r-24",
+    "title": "Kumpir",
+    "order": 3
+  },
+  {
+    "id": "s-86",
+    "restaurantId": "r-24",
+    "title": "İçecekler",
+    "order": 4
+  },
+  {
+    "id": "s-87",
+    "restaurantId": "r-25",
+    "title": "Kebaplar",
+    "order": 1
+  },
+  {
+    "id": "s-88",
+    "restaurantId": "r-25",
+    "title": "Pide & Lahmacun",
+    "order": 2
+  },
+  {
+    "id": "s-89",
+    "restaurantId": "r-25",
+    "title": "Tatlılar",
+    "order": 3
+  },
+  {
+    "id": "s-90",
+    "restaurantId": "r-25",
+    "title": "İçecekler",
+    "order": 4
+  },
+  {
+    "id": "s-91",
+    "restaurantId": "r-26",
+    "title": "Günün Menüsü",
+    "order": 1
+  },
+  {
+    "id": "s-92",
+    "restaurantId": "r-26",
+    "title": "Çorbalar",
+    "order": 2
+  },
+  {
+    "id": "s-93",
+    "restaurantId": "r-26",
+    "title": "Mantı & Hamur İşi",
+    "order": 3
+  },
+  {
+    "id": "s-94",
+    "restaurantId": "r-26",
+    "title": "İçecekler",
+    "order": 4
+  },
+  {
+    "id": "s-95",
+    "restaurantId": "r-27",
+    "title": "Buketler",
+    "order": 1
+  },
+  {
+    "id": "s-96",
+    "restaurantId": "r-28",
+    "title": "Mama",
+    "order": 1
+  },
+  {
+    "id": "s-97",
+    "restaurantId": "r-29",
+    "title": "Kırtasiye",
+    "order": 1
+  },
+  {
+    "id": "s-98",
+    "restaurantId": "r-30",
+    "title": "Kasap",
+    "order": 1
+  },
+  {
+    "id": "s-99",
+    "restaurantId": "r-30",
+    "title": "Manav",
+    "order": 2
+  },
+  {
+    "id": "s-100",
+    "restaurantId": "r-31",
+    "title": "Su",
+    "order": 1
+  },
+  {
+    "id": "s-101",
+    "restaurantId": "r-32",
+    "title": "Kişisel Bakım",
+    "order": 1
+  },
+  {
+    "id": "s-102",
+    "restaurantId": "r-33",
+    "title": "Kuruyemiş",
+    "order": 1
+  },
+  {
+    "id": "s-103",
+    "restaurantId": "r-34",
+    "title": "Temel Gıda",
+    "order": 1
+  },
+  {
+    "id": "s-m-1",
+    "restaurantId": "r-ymarket",
+    "title": "Fırsatlar",
+    "order": 1
+  },
+  {
+    "id": "s-m-2",
+    "restaurantId": "r-ymarket",
+    "title": "Meyve & Sebze",
+    "order": 2
+  },
+  {
+    "id": "s-m-3",
+    "restaurantId": "r-ymarket",
+    "title": "Et & Tavuk & Şarküteri",
+    "order": 3
+  },
+  {
+    "id": "s-m-4",
+    "restaurantId": "r-ymarket",
+    "title": "Su & İçecek",
+    "order": 4
+  },
+  {
+    "id": "s-m-5",
+    "restaurantId": "r-ymarket",
+    "title": "Atıştırmalık",
+    "order": 5
+  },
+  {
+    "id": "s-m-6",
+    "restaurantId": "r-ymarket",
+    "title": "Süt & Süt Ürünleri",
+    "order": 6
+  },
+  {
+    "id": "s-m-7",
+    "restaurantId": "r-ymarket",
+    "title": "Kahvaltılık",
+    "order": 7
+  },
+  {
+    "id": "s-m-8",
+    "restaurantId": "r-ymarket",
+    "title": "Fırından",
+    "order": 8
+  },
+  {
+    "id": "s-m-9",
+    "restaurantId": "r-ymarket",
+    "title": "Dondurma",
+    "order": 9
+  },
+  {
+    "id": "s-m-10",
+    "restaurantId": "r-ymarket",
+    "title": "Temel Gıda",
+    "order": 10
+  },
+  {
+    "id": "s-m-11",
+    "restaurantId": "r-ymarket",
+    "title": "Temizlik",
+    "order": 11
+  },
+  {
+    "id": "s-m-12",
+    "restaurantId": "r-ymarket",
+    "title": "Kişisel Bakım",
+    "order": 12
+  }
+]

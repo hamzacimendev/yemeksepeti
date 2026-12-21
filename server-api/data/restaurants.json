@@ -1,0 +1,1696 @@
+[
+  {
+    "id": "r-1",
+    "slug": "burgerium-besiktas",
+    "name": "Burgerium",
+    "kind": "restaurant",
+    "brandSlug": "burgerium",
+    "cuisineSlugs": [
+      "burger"
+    ],
+    "cuisineLabel": "Burger",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "image": "/img/restaurants/burgerium-besiktas.svg",
+    "rating": 3.7,
+    "ratingCount": 4000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 30,
+    "deliveryTimeMax": 40,
+    "distanceMeters": 4357,
+    "minBasket": 150,
+    "deliveryFee": 14.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": false,
+    "supportsPickup": false,
+    "badges": [],
+    "campaignSlugs": [
+      "firsat-menuleri"
+    ],
+    "about": "Burgerium, Beşiktaş bölgesinde burger alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Atatürk Cad. No:34, Beşiktaş / İstanbul",
+    "workingHours": "07:30 - 21:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-1-d1"
+      }
+    ],
+    "createdAt": "2024-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "r-2",
+    "slug": "burgerium-kadikoy",
+    "name": "Burgerium Kadıköy",
+    "kind": "restaurant",
+    "brandSlug": "burgerium",
+    "cuisineSlugs": [
+      "burger"
+    ],
+    "cuisineLabel": "Burger",
+    "city": "İstanbul",
+    "district": "Kadıköy",
+    "image": "/img/restaurants/burgerium-kadikoy.svg",
+    "rating": 4.1,
+    "ratingCount": 1000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 15,
+    "deliveryTimeMax": 25,
+    "distanceMeters": 2897,
+    "minBasket": 300,
+    "deliveryFee": 29.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": true,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": false,
+    "supportsPickup": true,
+    "badges": [
+      "Tüm ürünlerde %25"
+    ],
+    "campaignSlugs": [
+      "ilk-siparis-ucretsiz-teslimat"
+    ],
+    "about": "Burgerium Kadıköy, Kadıköy bölgesinde burger alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Cumhuriyet Cad. No:35, Kadıköy / İstanbul",
+    "workingHours": "09:00 - 22:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-2-d1"
+      }
+    ],
+    "createdAt": "2024-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "r-3",
+    "slug": "pizzamia-sisli",
+    "name": "Pizzamia",
+    "kind": "restaurant",
+    "brandSlug": "pizzamia",
+    "cuisineSlugs": [
+      "pizza"
+    ],
+    "cuisineLabel": "Pizza",
+    "city": "İstanbul",
+    "district": "Şişli",
+    "image": "/img/restaurants/pizzamia-sisli.svg",
+    "rating": 3.2,
+    "ratingCount": 3000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 25,
+    "deliveryTimeMax": 35,
+    "distanceMeters": 781,
+    "minBasket": 300,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": true,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [
+      "Tüm ürünlerde %15"
+    ],
+    "campaignSlugs": [
+      "pizza-ikili-firsat"
+    ],
+    "about": "Pizzamia, Şişli bölgesinde pizza alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Barbaros Cad. No:76, Şişli / İstanbul",
+    "workingHours": "10:00 - 23:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-3-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-3-d2"
+      }
+    ],
+    "createdAt": "2024-01-14T00:00:00.000Z"
+  },
+  {
+    "id": "r-4",
+    "slug": "pizzamia-atasehir",
+    "name": "Pizzamia Ataşehir",
+    "kind": "restaurant",
+    "brandSlug": "pizzamia",
+    "cuisineSlugs": [
+      "pizza"
+    ],
+    "cuisineLabel": "Pizza",
+    "city": "İstanbul",
+    "district": "Ataşehir",
+    "image": "/img/restaurants/pizzamia-atasehir.svg",
+    "rating": 4.3,
+    "ratingCount": 3000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 35,
+    "deliveryTimeMax": 45,
+    "distanceMeters": 1850,
+    "minBasket": 200,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": true,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [],
+    "campaignSlugs": [
+      "25-yil-firsati",
+      "tum-urunlerde-indirim",
+      "pizza-ikili-firsat"
+    ],
+    "about": "Pizzamia Ataşehir, Ataşehir bölgesinde pizza alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Bağdat Cad. No:205, Ataşehir / İstanbul",
+    "workingHours": "11:00 - 02:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-4-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-4-d2"
+      },
+      {
+        "title": "%20 indirim",
+        "description": "Seçili ürünlerde geçerli",
+        "variant": "light",
+        "id": "r-4-d3"
+      }
+    ],
+    "createdAt": "2024-12-22T00:00:00.000Z"
+  },
+  {
+    "id": "r-5",
+    "slug": "donerist-mecidiyekoy",
+    "name": "Dönerist",
+    "kind": "restaurant",
+    "brandSlug": "donerist",
+    "cuisineSlugs": [
+      "doner"
+    ],
+    "cuisineLabel": "Döner",
+    "city": "İstanbul",
+    "district": "Şişli",
+    "image": "/img/restaurants/donerist-mecidiyekoy.svg",
+    "rating": 4.5,
+    "ratingCount": 4000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 35,
+    "deliveryTimeMax": 50,
+    "distanceMeters": 4479,
+    "minBasket": 200,
+    "deliveryFee": 24.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": false,
+    "supportsPickup": true,
+    "badges": [
+      "Tüm ürünlerde %15"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri",
+      "dondurma-menuleri",
+      "ilk-siparis-ucretsiz-teslimat"
+    ],
+    "about": "Dönerist, Şişli bölgesinde döner alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Barbaros Cad. No:160, Şişli / İstanbul",
+    "workingHours": "07:30 - 21:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-5-d1"
+      }
+    ],
+    "createdAt": "2024-11-08T00:00:00.000Z"
+  },
+  {
+    "id": "r-6",
+    "slug": "donerist-bakirkoy",
+    "name": "Dönerist Bakırköy",
+    "kind": "restaurant",
+    "brandSlug": "donerist",
+    "cuisineSlugs": [
+      "doner"
+    ],
+    "cuisineLabel": "Döner",
+    "city": "İstanbul",
+    "district": "Bakırköy",
+    "image": "/img/restaurants/donerist-bakirkoy.svg",
+    "rating": 4.7,
+    "ratingCount": 4000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 10,
+    "deliveryTimeMax": 20,
+    "distanceMeters": 389,
+    "minBasket": 150,
+    "deliveryFee": 34.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": false,
+    "supportsPickup": false,
+    "badges": [
+      "Seçili ürünlerde %26"
+    ],
+    "campaignSlugs": [
+      "dondurma-menuleri"
+    ],
+    "about": "Dönerist Bakırköy, Bakırköy bölgesinde döner alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Atatürk Cad. No:218, Bakırköy / İstanbul",
+    "workingHours": "10:00 - 23:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-6-d1"
+      }
+    ],
+    "createdAt": "2024-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "r-7",
+    "slug": "kanatci-kardesler-bakirkoy",
+    "name": "Kanatçı Kardeşler",
+    "kind": "restaurant",
+    "brandSlug": "kanatci-kardesler",
+    "cuisineSlugs": [
+      "tavuk"
+    ],
+    "cuisineLabel": "Tavuk",
+    "city": "İstanbul",
+    "district": "Bakırköy",
+    "image": "/img/restaurants/kanatci-kardesler-bakirkoy.svg",
+    "rating": 3.7,
+    "ratingCount": 35000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 10,
+    "deliveryTimeMax": 20,
+    "distanceMeters": 1330,
+    "minBasket": 400,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": false,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [
+      "Seçili ürünlerde %12"
+    ],
+    "campaignSlugs": [
+      "tum-urunlerde-indirim",
+      "pizza-ikili-firsat",
+      "firsat-menuleri"
+    ],
+    "about": "Kanatçı Kardeşler, Bakırköy bölgesinde tavuk alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Atatürk Cad. No:65, Bakırköy / İstanbul",
+    "workingHours": "10:00 - 23:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-7-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-7-d2"
+      }
+    ],
+    "createdAt": "2024-06-15T00:00:00.000Z"
+  },
+  {
+    "id": "r-8",
+    "slug": "kofte-konagi-uskudar",
+    "name": "Köfte Konağı",
+    "kind": "restaurant",
+    "brandSlug": "kofte-konagi",
+    "cuisineSlugs": [
+      "kofte",
+      "kebap-turk-mutfagi"
+    ],
+    "cuisineLabel": "Köfte",
+    "city": "İstanbul",
+    "district": "Üsküdar",
+    "image": "/img/restaurants/kofte-konagi-uskudar.svg",
+    "rating": 4.6,
+    "ratingCount": 2000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 35,
+    "deliveryTimeMax": 50,
+    "distanceMeters": 3337,
+    "minBasket": 400,
+    "deliveryFee": 14.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [
+      "600₺'ye 200₺ indirim"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri",
+      "gel-al-20"
+    ],
+    "about": "Köfte Konağı, Üsküdar bölgesinde köfte alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Bağdat Cad. No:236, Üsküdar / İstanbul",
+    "workingHours": "00:00 - 24:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-8-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-8-d2"
+      }
+    ],
+    "createdAt": "2024-04-17T00:00:00.000Z"
+  },
+  {
+    "id": "r-9",
+    "slug": "tatlihane-1923-fatih",
+    "name": "Tatlıhane 1923",
+    "kind": "restaurant",
+    "brandSlug": "tatlihane-1923",
+    "cuisineSlugs": [
+      "tatli"
+    ],
+    "cuisineLabel": "Tatlı",
+    "city": "İstanbul",
+    "district": "Fatih",
+    "image": "/img/restaurants/tatlihane-1923-fatih.svg",
+    "rating": 4.7,
+    "ratingCount": 35000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 10,
+    "deliveryTimeMax": 25,
+    "distanceMeters": 1317,
+    "minBasket": 150,
+    "deliveryFee": 24.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": false,
+    "badges": [
+      "Seçili ürünlerde %26"
+    ],
+    "campaignSlugs": [
+      "25-yil-firsati",
+      "pizza-ikili-firsat",
+      "firsat-menuleri",
+      "dondurma-menuleri",
+      "gel-al-20"
+    ],
+    "about": "Tatlıhane 1923, Fatih bölgesinde tatlı alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Barbaros Cad. No:236, Fatih / İstanbul",
+    "workingHours": "11:00 - 02:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-9-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-9-d2"
+      }
+    ],
+    "createdAt": "2024-07-13T00:00:00.000Z"
+  },
+  {
+    "id": "r-10",
+    "slug": "lahmacun-sokagi-beyoglu",
+    "name": "Lahmacun Sokağı",
+    "kind": "restaurant",
+    "brandSlug": "lahmacun-sokagi",
+    "cuisineSlugs": [
+      "pide-lahmacun",
+      "kebap-turk-mutfagi"
+    ],
+    "cuisineLabel": "Pide & Lahmacun",
+    "city": "İstanbul",
+    "district": "Beyoğlu",
+    "image": "/img/restaurants/lahmacun-sokagi-beyoglu.svg",
+    "rating": 3.1,
+    "ratingCount": 15000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 35,
+    "deliveryTimeMax": 50,
+    "distanceMeters": 2074,
+    "minBasket": 300,
+    "deliveryFee": 9.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [
+      "Seçili ürünlerde %26"
+    ],
+    "campaignSlugs": [
+      "25-yil-firsati",
+      "pizza-ikili-firsat",
+      "firsat-menuleri",
+      "ilk-siparis-ucretsiz-teslimat"
+    ],
+    "about": "Lahmacun Sokağı, Beyoğlu bölgesinde pide & lahmacun alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Halaskargazi Cad. No:178, Beyoğlu / İstanbul",
+    "workingHours": "00:00 - 24:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-10-d1"
+      }
+    ],
+    "createdAt": "2024-10-12T00:00:00.000Z"
+  },
+  {
+    "id": "r-11",
+    "slug": "kahve-duragi-kadikoy",
+    "name": "Kahve Durağı",
+    "kind": "restaurant",
+    "brandSlug": "kahve-duragi",
+    "cuisineSlugs": [
+      "kahve"
+    ],
+    "cuisineLabel": "Kahve",
+    "city": "İstanbul",
+    "district": "Kadıköy",
+    "image": "/img/restaurants/kahve-duragi-kadikoy.svg",
+    "rating": 4.8,
+    "ratingCount": 500,
+    "priceLevel": 2,
+    "deliveryTimeMin": 15,
+    "deliveryTimeMax": 25,
+    "distanceMeters": 4338,
+    "minBasket": 150,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": false,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": false,
+    "badges": [],
+    "campaignSlugs": [
+      "tum-urunlerde-indirim"
+    ],
+    "about": "Kahve Durağı, Kadıköy bölgesinde kahve alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Barbaros Cad. No:197, Kadıköy / İstanbul",
+    "workingHours": "11:00 - 02:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-11-d1"
+      }
+    ],
+    "createdAt": "2024-02-07T00:00:00.000Z"
+  },
+  {
+    "id": "r-12",
+    "slug": "usta-pilavci",
+    "name": "Usta Pilavcı",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "ev-yemekleri"
+    ],
+    "cuisineLabel": "Ev Yemekleri",
+    "city": "İstanbul",
+    "district": "Beyoğlu",
+    "image": "/img/restaurants/usta-pilavci.svg",
+    "logo": "/img/logos/usta-pilavci.svg",
+    "rating": 3.3,
+    "ratingCount": 3000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 30,
+    "deliveryTimeMax": 40,
+    "distanceMeters": 975,
+    "minBasket": 300,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": false,
+    "supportsPickup": true,
+    "badges": [
+      "600₺'ye 200₺ indirim"
+    ],
+    "campaignSlugs": [
+      "firsat-menuleri",
+      "yilbasi-lezzetleri"
+    ],
+    "about": "Usta Pilavcı, Beyoğlu bölgesinde ev yemekleri alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Halaskargazi Cad. No:204, Beyoğlu / İstanbul",
+    "workingHours": "00:00 - 24:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-12-d1"
+      }
+    ],
+    "createdAt": "2024-03-25T00:00:00.000Z"
+  },
+  {
+    "id": "r-13",
+    "slug": "anadolu-sofrasi",
+    "name": "Anadolu Sofrası Ev Yemekleri",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "ev-yemekleri"
+    ],
+    "cuisineLabel": "Ev Yemekleri",
+    "city": "İstanbul",
+    "district": "Kağıthane",
+    "image": "/img/restaurants/anadolu-sofrasi.svg",
+    "logo": "/img/logos/anadolu-sofrasi.svg",
+    "rating": 4.2,
+    "ratingCount": 500,
+    "priceLevel": 1,
+    "deliveryTimeMin": 25,
+    "deliveryTimeMax": 35,
+    "distanceMeters": 4427,
+    "minBasket": 300,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": false,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": false,
+    "badges": [
+      "Seçili ürünlerde %26"
+    ],
+    "campaignSlugs": [
+      "ilk-siparis-ucretsiz-teslimat"
+    ],
+    "about": "Anadolu Sofrası Ev Yemekleri, Kağıthane bölgesinde ev yemekleri alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Atatürk Cad. No:214, Kağıthane / İstanbul",
+    "workingHours": "09:00 - 22:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-13-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-13-d2"
+      }
+    ],
+    "createdAt": "2024-09-15T00:00:00.000Z"
+  },
+  {
+    "id": "r-14",
+    "slug": "mersin-tantuncusu-ali",
+    "name": "Mersin Tantuncusu Ali",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "tantuni"
+    ],
+    "cuisineLabel": "Tantuni",
+    "city": "İstanbul",
+    "district": "Kadıköy",
+    "image": "/img/restaurants/mersin-tantuncusu-ali.svg",
+    "logo": "/img/logos/mersin-tantuncusu-ali.svg",
+    "rating": 3.8,
+    "ratingCount": 5000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 10,
+    "deliveryTimeMax": 25,
+    "distanceMeters": 2536,
+    "minBasket": 300,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": false,
+    "supportsPickup": true,
+    "badges": [
+      "600₺'ye 200₺ indirim"
+    ],
+    "campaignSlugs": [
+      "gel-al-20"
+    ],
+    "about": "Mersin Tantuncusu Ali, Kadıköy bölgesinde tantuni alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Atatürk Cad. No:197, Kadıköy / İstanbul",
+    "workingHours": "09:00 - 22:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-14-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-14-d2"
+      }
+    ],
+    "createdAt": "2024-11-27T00:00:00.000Z"
+  },
+  {
+    "id": "r-15",
+    "slug": "erzurum-cag-evi",
+    "name": "Erzurum Cağ Evi",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "kebap-turk-mutfagi"
+    ],
+    "cuisineLabel": "Kebap & Türk Mutfağı",
+    "city": "İstanbul",
+    "district": "Fatih",
+    "image": "/img/restaurants/erzurum-cag-evi.svg",
+    "logo": "/img/logos/erzurum-cag-evi.svg",
+    "rating": 4,
+    "ratingCount": 3000,
+    "priceLevel": 3,
+    "deliveryTimeMin": 30,
+    "deliveryTimeMax": 45,
+    "distanceMeters": 265,
+    "minBasket": 300,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": true,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri",
+      "dondurma-menuleri"
+    ],
+    "about": "Erzurum Cağ Evi, Fatih bölgesinde kebap & türk mutfağı alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Cumhuriyet Cad. No:206, Fatih / İstanbul",
+    "workingHours": "10:00 - 23:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-15-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-15-d2"
+      },
+      {
+        "title": "%20 indirim",
+        "description": "Seçili ürünlerde geçerli",
+        "variant": "light",
+        "id": "r-15-d3"
+      }
+    ],
+    "createdAt": "2024-10-05T00:00:00.000Z"
+  },
+  {
+    "id": "r-16",
+    "slug": "ege-balikcisi",
+    "name": "Ege Balıkçısı",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "balik-deniz-urunleri"
+    ],
+    "cuisineLabel": "Balık ve Deniz Ürünleri",
+    "city": "İstanbul",
+    "district": "Sarıyer",
+    "image": "/img/restaurants/ege-balikcisi.svg",
+    "logo": "/img/logos/ege-balikcisi.svg",
+    "rating": 3.8,
+    "ratingCount": 4000,
+    "priceLevel": 3,
+    "deliveryTimeMin": 25,
+    "deliveryTimeMax": 40,
+    "distanceMeters": 1625,
+    "minBasket": 300,
+    "deliveryFee": 14.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": false,
+    "supportsPickup": false,
+    "badges": [
+      "Tüm ürünlerde %20"
+    ],
+    "campaignSlugs": [
+      "firsat-menuleri",
+      "yilbasi-lezzetleri"
+    ],
+    "about": "Ege Balıkçısı, Sarıyer bölgesinde balık ve deniz ürünleri alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "İnönü Cad. No:92, Sarıyer / İstanbul",
+    "workingHours": "07:30 - 21:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-16-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-16-d2"
+      }
+    ],
+    "createdAt": "2024-06-14T00:00:00.000Z"
+  },
+  {
+    "id": "r-17",
+    "slug": "taco-loco",
+    "name": "Taco Loco",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "dunya-mutfagi"
+    ],
+    "cuisineLabel": "Dünya Mutfağı",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "image": "/img/restaurants/taco-loco.svg",
+    "logo": "/img/logos/taco-loco.svg",
+    "rating": 4.9,
+    "ratingCount": 100,
+    "priceLevel": 2,
+    "deliveryTimeMin": 20,
+    "deliveryTimeMax": 30,
+    "distanceMeters": 3865,
+    "minBasket": 300,
+    "deliveryFee": 29.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": true,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [],
+    "campaignSlugs": [
+      "25-yil-firsati",
+      "tum-urunlerde-indirim",
+      "firsat-menuleri",
+      "dondurma-menuleri"
+    ],
+    "about": "Taco Loco, Beşiktaş bölgesinde dünya mutfağı alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Atatürk Cad. No:165, Beşiktaş / İstanbul",
+    "workingHours": "00:00 - 24:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-17-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-17-d2"
+      }
+    ],
+    "createdAt": "2024-09-11T00:00:00.000Z"
+  },
+  {
+    "id": "r-18",
+    "slug": "wok-sokagi",
+    "name": "Wok Sokağı",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "dunya-mutfagi"
+    ],
+    "cuisineLabel": "Dünya Mutfağı",
+    "city": "İstanbul",
+    "district": "Ataşehir",
+    "image": "/img/restaurants/wok-sokagi.svg",
+    "logo": "/img/logos/wok-sokagi.svg",
+    "rating": 3.2,
+    "ratingCount": 35000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 15,
+    "deliveryTimeMax": 25,
+    "distanceMeters": 4704,
+    "minBasket": 300,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": true,
+    "isFeatured": false,
+    "isNew": true,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [
+      "Seçili ürünlerde %12"
+    ],
+    "campaignSlugs": [
+      "25-yil-firsati",
+      "firsat-menuleri",
+      "gel-al-20",
+      "ilk-siparis-ucretsiz-teslimat"
+    ],
+    "about": "Wok Sokağı, Ataşehir bölgesinde dünya mutfağı alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Cumhuriyet Cad. No:223, Ataşehir / İstanbul",
+    "workingHours": "11:00 - 02:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-18-d1"
+      }
+    ],
+    "createdAt": "2024-07-23T00:00:00.000Z"
+  },
+  {
+    "id": "r-19",
+    "slug": "aci-cigkofte",
+    "name": "Acı Çiğköfte",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "cig-kofte"
+    ],
+    "cuisineLabel": "Çiğ Köfte",
+    "city": "İstanbul",
+    "district": "Esenyurt",
+    "image": "/img/restaurants/aci-cigkofte.svg",
+    "logo": "/img/logos/aci-cigkofte.svg",
+    "rating": 5,
+    "ratingCount": 10000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 25,
+    "deliveryTimeMax": 35,
+    "distanceMeters": 2925,
+    "minBasket": 300,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": true,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": false,
+    "supportsPickup": true,
+    "badges": [],
+    "campaignSlugs": [
+      "tum-urunlerde-indirim",
+      "firsat-menuleri"
+    ],
+    "about": "Acı Çiğköfte, Esenyurt bölgesinde çiğ köfte alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Barbaros Cad. No:1, Esenyurt / İstanbul",
+    "workingHours": "07:30 - 21:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-19-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-19-d2"
+      }
+    ],
+    "createdAt": "2024-08-22T00:00:00.000Z"
+  },
+  {
+    "id": "r-20",
+    "slug": "kahvalti-bahcesi",
+    "name": "Kahvaltı Bahçesi",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "kahvalti-borek"
+    ],
+    "cuisineLabel": "Kahvaltı & Börek",
+    "city": "İstanbul",
+    "district": "Üsküdar",
+    "image": "/img/restaurants/kahvalti-bahcesi.svg",
+    "logo": "/img/logos/kahvalti-bahcesi.svg",
+    "rating": 4.9,
+    "ratingCount": 3000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 35,
+    "deliveryTimeMax": 45,
+    "distanceMeters": 2373,
+    "minBasket": 150,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": false,
+    "supportsPickup": false,
+    "badges": [
+      "Tüm ürünlerde %20"
+    ],
+    "campaignSlugs": [
+      "25-yil-firsati",
+      "firsat-menuleri",
+      "dondurma-menuleri",
+      "gel-al-20"
+    ],
+    "about": "Kahvaltı Bahçesi, Üsküdar bölgesinde kahvaltı & börek alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "İnönü Cad. No:200, Üsküdar / İstanbul",
+    "workingHours": "09:00 - 22:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-20-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-20-d2"
+      }
+    ],
+    "createdAt": "2024-03-03T00:00:00.000Z"
+  },
+  {
+    "id": "r-21",
+    "slug": "tostcu-mehmet",
+    "name": "Tostçu Mehmet",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "tost-sandvic"
+    ],
+    "cuisineLabel": "Tost & Sandviç",
+    "city": "İstanbul",
+    "district": "Kadıköy",
+    "image": "/img/restaurants/tostcu-mehmet.svg",
+    "logo": "/img/logos/tostcu-mehmet.svg",
+    "rating": 4.1,
+    "ratingCount": 10000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 30,
+    "deliveryTimeMax": 45,
+    "distanceMeters": 1159,
+    "minBasket": 400,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": true,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [
+      "Tüm ürünlerde %20"
+    ],
+    "campaignSlugs": [
+      "firsat-menuleri",
+      "yilbasi-lezzetleri",
+      "ilk-siparis-ucretsiz-teslimat"
+    ],
+    "about": "Tostçu Mehmet, Kadıköy bölgesinde tost & sandviç alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Cumhuriyet Cad. No:47, Kadıköy / İstanbul",
+    "workingHours": "11:00 - 02:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-21-d1"
+      }
+    ],
+    "createdAt": "2024-10-11T00:00:00.000Z"
+  },
+  {
+    "id": "r-22",
+    "slug": "gelato-bianco",
+    "name": "Gelato Bianco",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "dondurma",
+      "tatli"
+    ],
+    "cuisineLabel": "Dondurma",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "image": "/img/restaurants/gelato-bianco.svg",
+    "logo": "/img/logos/gelato-bianco.svg",
+    "rating": 4.1,
+    "ratingCount": 100,
+    "priceLevel": 2,
+    "deliveryTimeMin": 20,
+    "deliveryTimeMax": 35,
+    "distanceMeters": 2820,
+    "minBasket": 300,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": true,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [],
+    "campaignSlugs": [
+      "pizza-ikili-firsat",
+      "firsat-menuleri"
+    ],
+    "about": "Gelato Bianco, Beşiktaş bölgesinde dondurma alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Bağdat Cad. No:77, Beşiktaş / İstanbul",
+    "workingHours": "09:00 - 22:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-22-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-22-d2"
+      },
+      {
+        "title": "%20 indirim",
+        "description": "Seçili ürünlerde geçerli",
+        "variant": "light",
+        "id": "r-22-d3"
+      }
+    ],
+    "createdAt": "2024-11-15T00:00:00.000Z"
+  },
+  {
+    "id": "r-23",
+    "slug": "milfoy-pastanesi",
+    "name": "Milföy Pastanesi",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "pastane-firin",
+      "tatli"
+    ],
+    "cuisineLabel": "Pastane & Fırın",
+    "city": "İstanbul",
+    "district": "Şişli",
+    "image": "/img/restaurants/milfoy-pastanesi.svg",
+    "logo": "/img/logos/milfoy-pastanesi.svg",
+    "rating": 4.2,
+    "ratingCount": 10000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 10,
+    "deliveryTimeMax": 25,
+    "distanceMeters": 2501,
+    "minBasket": 150,
+    "deliveryFee": 24.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": true,
+    "isFeatured": true,
+    "isNew": true,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [
+      "Tüm ürünlerde %20"
+    ],
+    "campaignSlugs": [
+      "25-yil-firsati",
+      "tum-urunlerde-indirim"
+    ],
+    "about": "Milföy Pastanesi, Şişli bölgesinde pastane & fırın alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Cumhuriyet Cad. No:166, Şişli / İstanbul",
+    "workingHours": "11:00 - 02:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-23-d1"
+      }
+    ],
+    "createdAt": "2024-11-11T00:00:00.000Z"
+  },
+  {
+    "id": "r-24",
+    "slug": "ortakoy-kumpir",
+    "name": "Ortaköy Kumpir Köşkü",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "dunya-mutfagi"
+    ],
+    "cuisineLabel": "Dünya Mutfağı",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "image": "/img/restaurants/ortakoy-kumpir.svg",
+    "logo": "/img/logos/ortakoy-kumpir.svg",
+    "rating": 3.6,
+    "ratingCount": 35000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 30,
+    "deliveryTimeMax": 40,
+    "distanceMeters": 4463,
+    "minBasket": 400,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [
+      "Tüm ürünlerde %25"
+    ],
+    "campaignSlugs": [
+      "pizza-ikili-firsat",
+      "ilk-siparis-ucretsiz-teslimat"
+    ],
+    "about": "Ortaköy Kumpir Köşkü, Beşiktaş bölgesinde dünya mutfağı alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Cumhuriyet Cad. No:182, Beşiktaş / İstanbul",
+    "workingHours": "10:00 - 23:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-24-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-24-d2"
+      }
+    ],
+    "createdAt": "2024-03-12T00:00:00.000Z"
+  },
+  {
+    "id": "r-25",
+    "slug": "iskenderci-hasan",
+    "name": "İskenderci Hasan Usta",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "kebap-turk-mutfagi",
+      "doner"
+    ],
+    "cuisineLabel": "Kebap & Türk Mutfağı",
+    "city": "İstanbul",
+    "district": "Bakırköy",
+    "image": "/img/restaurants/iskenderci-hasan.svg",
+    "logo": "/img/logos/iskenderci-hasan.svg",
+    "rating": 3.9,
+    "ratingCount": 2000,
+    "priceLevel": 3,
+    "deliveryTimeMin": 30,
+    "deliveryTimeMax": 45,
+    "distanceMeters": 1256,
+    "minBasket": 300,
+    "deliveryFee": 29.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [
+      "Seçili ürünlerde %12"
+    ],
+    "campaignSlugs": [
+      "pizza-ikili-firsat",
+      "firsat-menuleri",
+      "yilbasi-lezzetleri"
+    ],
+    "about": "İskenderci Hasan Usta, Bakırköy bölgesinde kebap & türk mutfağı alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "İnönü Cad. No:215, Bakırköy / İstanbul",
+    "workingHours": "10:00 - 23:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-25-d1"
+      },
+      {
+        "title": "200 TL indirim (LEZZET)",
+        "description": "Tüm ürünlerde geçerli. Sepette uygulanır",
+        "code": "LEZZET",
+        "variant": "light",
+        "id": "r-25-d2"
+      },
+      {
+        "title": "%20 indirim",
+        "description": "Seçili ürünlerde geçerli",
+        "variant": "light",
+        "id": "r-25-d3"
+      }
+    ],
+    "createdAt": "2024-06-07T00:00:00.000Z"
+  },
+  {
+    "id": "r-26",
+    "slug": "mantici-nine",
+    "name": "Mantıcı Nine",
+    "kind": "restaurant",
+    "cuisineSlugs": [
+      "ev-yemekleri"
+    ],
+    "cuisineLabel": "Ev Yemekleri",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "image": "/img/restaurants/mantici-nine.svg",
+    "logo": "/img/logos/mantici-nine.svg",
+    "rating": 3.3,
+    "ratingCount": 15000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 25,
+    "deliveryTimeMax": 40,
+    "distanceMeters": 1441,
+    "minBasket": 150,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": true,
+    "badges": [
+      "Seçili ürünlerde %12"
+    ],
+    "campaignSlugs": [
+      "yilbasi-lezzetleri",
+      "dondurma-menuleri"
+    ],
+    "about": "Mantıcı Nine, Beşiktaş bölgesinde ev yemekleri alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Bağdat Cad. No:208, Beşiktaş / İstanbul",
+    "workingHours": "11:00 - 02:00",
+    "deals": [
+      {
+        "title": "Yalnızca uygulamaya özel",
+        "description": "Daha fazla indirimden yararlanmak için uygulamayı indirin",
+        "variant": "dark",
+        "id": "r-26-d1"
+      }
+    ],
+    "createdAt": "2024-04-02T00:00:00.000Z"
+  },
+  {
+    "id": "r-27",
+    "slug": "cicek-bahcesi",
+    "name": "Çiçek Bahçesi",
+    "kind": "shop",
+    "shopCategory": "cicek",
+    "cuisineSlugs": [],
+    "cuisineLabel": "Çiçek",
+    "city": "İstanbul",
+    "district": "Şişli",
+    "image": "/img/restaurants/cicek-bahcesi.svg",
+    "logo": "/img/logos/cicek-bahcesi.svg",
+    "rating": 4.1,
+    "ratingCount": 100,
+    "priceLevel": 2,
+    "deliveryTimeMin": 25,
+    "deliveryTimeMax": 35,
+    "distanceMeters": 1333,
+    "minBasket": 150,
+    "deliveryFee": 9.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": false,
+    "supportsPickup": false,
+    "badges": [
+      "Tüm ürünlerde %20"
+    ],
+    "campaignSlugs": [
+      "pizza-ikili-firsat",
+      "ilk-siparis-ucretsiz-teslimat"
+    ],
+    "about": "Çiçek Bahçesi, Şişli bölgesinde mağaza alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Cumhuriyet Cad. No:181, Şişli / İstanbul",
+    "workingHours": "10:00 - 23:00",
+    "deals": [],
+    "createdAt": "2024-07-16T00:00:00.000Z"
+  },
+  {
+    "id": "r-28",
+    "slug": "patili-dostlar",
+    "name": "Patili Dostlar Pet Shop",
+    "kind": "shop",
+    "shopCategory": "pet-shop",
+    "cuisineSlugs": [],
+    "cuisineLabel": "Pet Shop",
+    "city": "İstanbul",
+    "district": "Kadıköy",
+    "image": "/img/restaurants/patili-dostlar.svg",
+    "logo": "/img/logos/patili-dostlar.svg",
+    "rating": 4.6,
+    "ratingCount": 3000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 35,
+    "deliveryTimeMax": 50,
+    "distanceMeters": 2994,
+    "minBasket": 150,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": false,
+    "badges": [
+      "Seçili ürünlerde %12"
+    ],
+    "campaignSlugs": [
+      "dondurma-menuleri"
+    ],
+    "about": "Patili Dostlar Pet Shop, Kadıköy bölgesinde mağaza alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "İnönü Cad. No:3, Kadıköy / İstanbul",
+    "workingHours": "07:30 - 21:00",
+    "deals": [],
+    "createdAt": "2024-03-11T00:00:00.000Z"
+  },
+  {
+    "id": "r-29",
+    "slug": "mahalle-kirtasiye",
+    "name": "Mahalle Kırtasiye",
+    "kind": "shop",
+    "shopCategory": "ev-yasam",
+    "cuisineSlugs": [],
+    "cuisineLabel": "Ev & Yaşam",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "image": "/img/restaurants/mahalle-kirtasiye.svg",
+    "logo": "/img/logos/mahalle-kirtasiye.svg",
+    "rating": 4.2,
+    "ratingCount": 3000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 35,
+    "deliveryTimeMax": 45,
+    "distanceMeters": 2409,
+    "minBasket": 150,
+    "deliveryFee": 29.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": false,
+    "badges": [
+      "Seçili ürünlerde %12"
+    ],
+    "campaignSlugs": [
+      "dondurma-menuleri"
+    ],
+    "about": "Mahalle Kırtasiye, Beşiktaş bölgesinde mağaza alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Atatürk Cad. No:77, Beşiktaş / İstanbul",
+    "workingHours": "00:00 - 24:00",
+    "deals": [],
+    "createdAt": "2024-03-10T00:00:00.000Z"
+  },
+  {
+    "id": "r-30",
+    "slug": "taze-manav",
+    "name": "Taze Manav & Kasap",
+    "kind": "shop",
+    "shopCategory": "kasap-manav",
+    "cuisineSlugs": [],
+    "cuisineLabel": "Kasap & Manav",
+    "city": "İstanbul",
+    "district": "Üsküdar",
+    "image": "/img/restaurants/taze-manav.svg",
+    "logo": "/img/logos/taze-manav.svg",
+    "rating": 3.6,
+    "ratingCount": 4000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 25,
+    "deliveryTimeMax": 35,
+    "distanceMeters": 4449,
+    "minBasket": 150,
+    "deliveryFee": 14.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": false,
+    "badges": [
+      "Tüm ürünlerde %20"
+    ],
+    "campaignSlugs": [
+      "tum-urunlerde-indirim",
+      "pizza-ikili-firsat",
+      "yilbasi-lezzetleri",
+      "gel-al-20",
+      "ilk-siparis-ucretsiz-teslimat"
+    ],
+    "about": "Taze Manav & Kasap, Üsküdar bölgesinde mağaza alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Atatürk Cad. No:1, Üsküdar / İstanbul",
+    "workingHours": "11:00 - 02:00",
+    "deals": [],
+    "createdAt": "2024-07-28T00:00:00.000Z"
+  },
+  {
+    "id": "r-31",
+    "slug": "kaynak-su",
+    "name": "Kaynak Su Bayii",
+    "kind": "shop",
+    "shopCategory": "su",
+    "cuisineSlugs": [],
+    "cuisineLabel": "Su",
+    "city": "İstanbul",
+    "district": "Ataşehir",
+    "image": "/img/restaurants/kaynak-su.svg",
+    "logo": "/img/logos/kaynak-su.svg",
+    "rating": 3.2,
+    "ratingCount": 2000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 35,
+    "deliveryTimeMax": 50,
+    "distanceMeters": 3446,
+    "minBasket": 150,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": false,
+    "badges": [
+      "Seçili ürünlerde %26"
+    ],
+    "campaignSlugs": [],
+    "about": "Kaynak Su Bayii, Ataşehir bölgesinde mağaza alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Cumhuriyet Cad. No:153, Ataşehir / İstanbul",
+    "workingHours": "11:00 - 02:00",
+    "deals": [],
+    "createdAt": "2024-01-19T00:00:00.000Z"
+  },
+  {
+    "id": "r-32",
+    "slug": "guzellik-kosesi",
+    "name": "Güzellik Köşesi",
+    "kind": "shop",
+    "shopCategory": "bakim-kozmetik",
+    "cuisineSlugs": [],
+    "cuisineLabel": "Bakım ve Kozmetik",
+    "city": "İstanbul",
+    "district": "Bakırköy",
+    "image": "/img/restaurants/guzellik-kosesi.svg",
+    "logo": "/img/logos/guzellik-kosesi.svg",
+    "rating": 3.6,
+    "ratingCount": 5000,
+    "priceLevel": 2,
+    "deliveryTimeMin": 20,
+    "deliveryTimeMax": 30,
+    "distanceMeters": 3647,
+    "minBasket": 150,
+    "deliveryFee": 0,
+    "firstOrderFreeDelivery": false,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": false,
+    "supportsPickup": false,
+    "badges": [
+      "Tüm ürünlerde %20"
+    ],
+    "campaignSlugs": [
+      "gel-al-20"
+    ],
+    "about": "Güzellik Köşesi, Bakırköy bölgesinde mağaza alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Atatürk Cad. No:182, Bakırköy / İstanbul",
+    "workingHours": "00:00 - 24:00",
+    "deals": [],
+    "createdAt": "2024-07-21T00:00:00.000Z"
+  },
+  {
+    "id": "r-33",
+    "slug": "kuruyemisci-osman",
+    "name": "Kuruyemişçi Osman",
+    "kind": "shop",
+    "shopCategory": "firin-kuruyemis",
+    "cuisineSlugs": [],
+    "cuisineLabel": "Fırın & Kuruyemiş",
+    "city": "İstanbul",
+    "district": "Fatih",
+    "image": "/img/restaurants/kuruyemisci-osman.svg",
+    "logo": "/img/logos/kuruyemisci-osman.svg",
+    "rating": 3,
+    "ratingCount": 100,
+    "priceLevel": 1,
+    "deliveryTimeMin": 20,
+    "deliveryTimeMax": 35,
+    "distanceMeters": 3461,
+    "minBasket": 150,
+    "deliveryFee": 29.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": false,
+    "isFeatured": false,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": false,
+    "badges": [
+      "Seçili ürünlerde %12"
+    ],
+    "campaignSlugs": [
+      "dondurma-menuleri"
+    ],
+    "about": "Kuruyemişçi Osman, Fatih bölgesinde mağaza alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "Atatürk Cad. No:141, Fatih / İstanbul",
+    "workingHours": "10:00 - 23:00",
+    "deals": [],
+    "createdAt": "2024-08-08T00:00:00.000Z"
+  },
+  {
+    "id": "r-34",
+    "slug": "semt-marketi",
+    "name": "Semt Marketi",
+    "kind": "shop",
+    "shopCategory": "yerel-marketler",
+    "cuisineSlugs": [],
+    "cuisineLabel": "Yerel Marketler",
+    "city": "İstanbul",
+    "district": "Kağıthane",
+    "image": "/img/restaurants/semt-marketi.svg",
+    "logo": "/img/logos/semt-marketi.svg",
+    "rating": 4.1,
+    "ratingCount": 4000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 10,
+    "deliveryTimeMax": 25,
+    "distanceMeters": 3656,
+    "minBasket": 150,
+    "deliveryFee": 29.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": true,
+    "isFeatured": false,
+    "isNew": true,
+    "acceptsCoupon": true,
+    "supportsPickup": false,
+    "badges": [
+      "Tüm ürünlerde %15"
+    ],
+    "campaignSlugs": [
+      "dondurma-menuleri"
+    ],
+    "about": "Semt Marketi, Kağıthane bölgesinde mağaza alanında hizmet veriyor. Tüm ürünler sipariş üzerine hazırlanır.",
+    "address": "İnönü Cad. No:137, Kağıthane / İstanbul",
+    "workingHours": "09:00 - 22:00",
+    "deals": [],
+    "createdAt": "2024-09-21T00:00:00.000Z"
+  },
+  {
+    "id": "r-ymarket",
+    "slug": "y-market",
+    "name": "Y-Market, Merkez",
+    "kind": "shop",
+    "shopCategory": "supermarket",
+    "cuisineSlugs": [],
+    "cuisineLabel": "Süpermarket",
+    "city": "İstanbul",
+    "district": "Şişli",
+    "image": "/img/restaurants/y-market.svg",
+    "logo": "/img/logos/y-market.svg",
+    "rating": 4.6,
+    "ratingCount": 50000,
+    "priceLevel": 1,
+    "deliveryTimeMin": 15,
+    "deliveryTimeMax": 25,
+    "distanceMeters": 900,
+    "minBasket": 250,
+    "deliveryFee": 59.99,
+    "firstOrderFreeDelivery": true,
+    "isExpress": true,
+    "isFeatured": true,
+    "isNew": false,
+    "acceptsCoupon": true,
+    "supportsPickup": false,
+    "badges": [
+      "Tüm ürünlerde %15"
+    ],
+    "campaignSlugs": [],
+    "about": "Y-Market, binlerce ürünü dakikalar içinde kapınıza getiren klon uygulamanın market servisidir.",
+    "address": "Halaskargazi Cad. No:100, Şişli / İstanbul",
+    "workingHours": "00:00 - 24:00",
+    "deals": [],
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  }
+]

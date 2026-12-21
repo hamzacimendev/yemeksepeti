@@ -1,0 +1,82 @@
+[
+  {
+    "id": "br-1",
+    "slug": "burgerium",
+    "name": "Burgerium",
+    "logo": "/img/logos/burgerium.svg",
+    "color": "#D35400",
+    "description": "Günlük çekilen dana etiyle hazırlanan el yapımı burgerler.",
+    "cuisineSlug": "burger",
+    "foundedYear": 2012
+  },
+  {
+    "id": "br-2",
+    "slug": "pizzamia",
+    "name": "Pizzamia",
+    "logo": "/img/logos/pizzamia.svg",
+    "color": "#C0392B",
+    "description": "48 saat dinlendirilmiş hamurla taş fırın pizzalar.",
+    "cuisineSlug": "pizza",
+    "foundedYear": 2009
+  },
+  {
+    "id": "br-3",
+    "slug": "donerist",
+    "name": "Dönerist",
+    "logo": "/img/logos/donerist.svg",
+    "color": "#8E5B2F",
+    "description": "Yaprak et ve tavuk dönerde ustalık.",
+    "cuisineSlug": "doner",
+    "foundedYear": 2015
+  },
+  {
+    "id": "br-4",
+    "slug": "kanatci-kardesler",
+    "name": "Kanatçı Kardeşler",
+    "logo": "/img/logos/kanatci-kardesler.svg",
+    "color": "#E67E22",
+    "description": "Özel soslu çıtır kanatlar ve tavuk menüleri.",
+    "cuisineSlug": "tavuk",
+    "foundedYear": 2017
+  },
+  {
+    "id": "br-5",
+    "slug": "kofte-konagi",
+    "name": "Köfte Konağı",
+    "logo": "/img/logos/kofte-konagi.svg",
+    "color": "#7B3F00",
+    "description": "Kasap köfte ve yanında fasulye piyaz.",
+    "cuisineSlug": "kofte",
+    "foundedYear": 1998
+  },
+  {
+    "id": "br-6",
+    "slug": "tatlihane-1923",
+    "name": "Tatlıhane 1923",
+    "logo": "/img/logos/tatlihane-1923.svg",
+    "color": "#B03A6B",
+    "description": "Kuşaktan kuşağa aktarılan sütlü tatlı tarifleri.",
+    "cuisineSlug": "tatli",
+    "foundedYear": 1923
+  },
+  {
+    "id": "br-7",
+    "slug": "lahmacun-sokagi",
+    "name": "Lahmacun Sokağı",
+    "logo": "/img/logos/lahmacun-sokagi.svg",
+    "color": "#A0522D",
+    "description": "İncecik hamur, bol malzeme, odun ateşi.",
+    "cuisineSlug": "pide-lahmacun",
+    "foundedYear": 2011
+  },
+  {
+    "id": "br-8",
+    "slug": "kahve-duragi",
+    "name": "Kahve Durağı",
+    "logo": "/img/logos/kahve-duragi.svg",
+    "color": "#4E342E",
+    "description": "Yerel kavrum çekirdeklerle demlenen kahveler.",
+    "cuisineSlug": "kahve",
+    "foundedYear": 2016
+  }
+]

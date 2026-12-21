@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "bakim-kozmetik",
+    "name": "Bakım ve Kozmetik"
+  },
+  {
+    "slug": "cicek",
+    "name": "Çiçek"
+  },
+  {
+    "slug": "ev-yasam",
+    "name": "Ev & Yaşam"
+  },
+  {
+    "slug": "firin-kuruyemis",
+    "name": "Fırın & Kuruyemiş"
+  },
+  {
+    "slug": "kasap-manav",
+    "name": "Kasap & Manav"
+  },
+  {
+    "slug": "pet-shop",
+    "name": "Pet Shop"
+  },
+  {
+    "slug": "su",
+    "name": "Su"
+  },
+  {
+    "slug": "supermarket",
+    "name": "Süpermarket"
+  },
+  {
+    "slug": "yerel-marketler",
+    "name": "Yerel Marketler"
+  }
+]
