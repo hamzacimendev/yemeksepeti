@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-surface text-ink antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply font-sans text-sm;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand ring-offset-2;
+  }
+}
+
+@layer components {
+  .ys-link {
+    @apply underline decoration-1 underline-offset-4 hover:text-brand;
+  }
+  .ys-card {
+    @apply rounded-lg border border-line bg-surface;
+  }
+  .ys-skeleton {
+    background: linear-gradient(90deg, #efefef 0px, #f7f7f7 40px, #efefef 80px);
+    background-size: 800px 100%;
+    @apply animate-shimmer rounded;
+  }
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
