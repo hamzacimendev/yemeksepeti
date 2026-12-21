@@ -41,9 +41,73 @@ async function hash(text: string): Promise<string> {
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('')
 }
 
+/** Demo modu test kullanıcısı (README'de belgelenmiştir) */
+export const DEMO_USER = { email: 'test@ys-klon.dev', password: 'Test1234' }
+
 export class LocalBackend implements Backend {
   readonly kind = 'local' as const
   private listeners = new Set<(u: AuthUser | null) => void>()
+  private seeding: Promise<void>
+
+  constructor() {
+    this.seeding = this.seedDemoData()
+  }
+
+  /** İlk açılışta bir test kullanıcısı, adres ve örnek sipariş oluşturur */
+  private async seedDemoData() {
+    const db = this.read()
+    if (db.users.some((u) => u.email === DEMO_USER.email)) return
+    const uid = 'local-demo-user'
+    const now = Date.now()
+    const address: Address = {
+      id: 'demo-addr-1',
+      label: 'Ev',
+      title: 'Ev',
+      city: 'İstanbul',
+      district: 'Beşiktaş',
+      neighborhood: 'Sinanpaşa Mah.',
+      street: 'Örnek Sokak',
+      buildingNo: '12',
+      floor: '3',
+      apartmentNo: '7',
+      phone: '05551112233',
+      isDefault: true,
+      createdAt: new Date(now - 86400000 * 30).toISOString(),
+    }
+    const order: Order = {
+      id: 'demo-order-1',
+      code: 'demo-2651-ys01',
+      userId: uid,
+      restaurantId: 'r-14',
+      restaurantSlug: 'mersin-tantuncusu-ali',
+      restaurantName: 'Mersin Tantuncusu Ali',
+      restaurantLogo: '/img/logos/mersin-tantuncusu-ali.svg',
+      items: [
+        { key: 'p-135::::', productId: 'p-135', restaurantId: 'r-14', name: 'Ekmek Arası Tavuk Tantuni', image: '/img/products/p-135.svg', unitPrice: 194, quantity: 2, selectedOptions: [] },
+        { key: 'p-138::::', productId: 'p-138', restaurantId: 'r-14', name: 'Ayran (30 cl)', image: '/img/products/p-138.svg', unitPrice: 35, quantity: 1, selectedOptions: [] },
+      ],
+      address,
+      mode: 'delivery',
+      deliveryOption: 'standard',
+      contactless: false,
+      payment: { method: 'online_card', cardBrand: 'mastercard', cardLast4: '0270', cardHolder: 'TEST KULLANICI' },
+      subtotal: 423,
+      deliveryFee: 0,
+      discount: 0,
+      total: 423,
+      status: 'delivered',
+      createdAt: new Date(now - 86400000 * 3).toISOString(),
+      deliveredAt: new Date(now - 86400000 * 3 + 1800000).toISOString(),
+      reviewed: false,
+    }
+    const user: LocalUser = { uid, email: DEMO_USER.email, passwordHash: await hash(DEMO_USER.password), displayName: 'Test Kullanıcı' }
+    this.mutate((d) => {
+      d.users.push(user)
+      d.profiles[uid] = { uid, email: DEMO_USER.email, firstName: 'Test', lastName: 'Kullanıcı', phone: '05551112233', marketingConsent: false, createdAt: address.createdAt }
+      d.addresses[uid] = [address]
+      d.orders.push(order)
+    })
+  }
 
   private read(): LocalDb {
     try {
@@ -89,6 +153,7 @@ export class LocalBackend implements Backend {
   }
 
   async login(email: string, password: string) {
+    await this.seeding
     const db = this.read()
     const user = db.users.find((u) => u.email.toLowerCase() === email.toLowerCase())
     if (!user || user.passwordHash !== (await hash(password))) throw new LocalAuthError('auth/invalid-credential')
