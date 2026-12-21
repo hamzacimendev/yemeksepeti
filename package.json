@@ -15,7 +15,8 @@
     "start": "concurrently -k -n api,web -c magenta,cyan \"npm:api\" \"npm:dev\"",
     "typecheck": "nuxt typecheck",
     "lint": "eslint .",
-    "test": "vitest run"
+    "test": "vitest run",
+    "seed": "tsx server-api/scripts/generate-data.ts"
   },
   "engines": {
     "node": ">=20"
