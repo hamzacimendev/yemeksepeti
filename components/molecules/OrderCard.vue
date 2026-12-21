@@ -1,23 +1,17 @@
 <script setup lang="ts">
 import type { Order } from '~/types'
 import { formatOrderDate, formatPrice } from '~/utils/format'
+import { orderStatusLabels } from '~/utils/order'
 
-/** Molecule: "Önceki Siparişlerim" listesindeki sipariş kartı */
-const props = defineProps<{ order: Order }>()
+/** Molecule: "Önceki Siparişlerim" listesindeki sipariş kartı. Görünen durum prop olarak gelir. */
+const props = defineProps<{ order: Order; status: Order['status'] }>()
 const emit = defineEmits<{ reorder: [Order] }>()
 
-const statusText: Record<Order['status'], string> = {
-  received: 'Sipariş alındı',
-  preparing: 'Hazırlanıyor',
-  on_the_way: 'Yolda',
-  delivered: 'teslim edildi',
-  cancelled: 'İptal edildi',
-}
 
 const dateLine = computed(() =>
-  props.order.status === 'delivered'
-    ? `${formatOrderDate(props.order.deliveredAt ?? props.order.createdAt)} tarihinde teslim edildi`
-    : `${formatOrderDate(props.order.createdAt)} · ${statusText[props.order.status]}`,
+  props.status === 'delivered'
+    ? `${formatOrderDate(props.order.createdAt)} tarihinde teslim edildi`
+    : `${formatOrderDate(props.order.createdAt)} · ${orderStatusLabels[props.status]}`,
 )
 </script>
 

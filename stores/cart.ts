@@ -99,6 +99,20 @@ export const useCartStore = defineStore('cart', () => {
     touch()
   }
 
+  /** "Siparişi Tekrarla": önceki siparişin satırlarını aynı seçeneklerle sepete geri yükler */
+  function restoreItems(restaurant: Restaurant, lines: CartItem[]) {
+    clear(false)
+    cart.value.restaurantId = restaurant.id
+    cart.value.restaurantSlug = restaurant.slug
+    cart.value.restaurantName = restaurant.name
+    cart.value.restaurantLogo = restaurant.logo
+    cart.value.deliveryTime = `${restaurant.deliveryTimeMin}-${restaurant.deliveryTimeMax}`
+    cart.value.minBasket = restaurant.minBasket
+    cart.value.deliveryFee = restaurant.deliveryFee
+    cart.value.items = lines.map((l) => ({ ...l }))
+    touch()
+  }
+
   function updateQuantity(key: string, quantity: number) {
     const item = cart.value.items.find((i) => i.key === key)
     if (!item) return
@@ -207,6 +221,7 @@ export const useCartStore = defineStore('cart', () => {
     quantityOf,
     belongsToOtherRestaurant,
     addItem,
+    restoreItems,
     updateQuantity,
     removeItem,
     clear,

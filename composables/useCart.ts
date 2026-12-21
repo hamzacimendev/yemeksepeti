@@ -1,4 +1,4 @@
-import type { Product, Restaurant, SelectedOption } from '~/types'
+import type { ApiResponse, Order, Product, Restaurant, SelectedOption } from '~/types'
 
 /**
  * Sepet akışları: seçenekli ürünlerde modal açma, farklı restorandan ürün eklerken onay sorma,
@@ -37,5 +37,18 @@ export function useCart() {
     return true
   }
 
-  return { cart, select, add }
+  /** Önceki siparişi tekrarla: restoranı API'den alır, satırları sepete yükler ve ödeme sayfasına gider */
+  async function reorder(order: Order) {
+    try {
+      const restaurant = (await apiFetch<ApiResponse<Restaurant>>(`/restaurants/${order.restaurantSlug}`)).data
+      if (!(await confirmRestaurantSwitch(restaurant))) return
+      cart.restoreItems(restaurant, order.items)
+      toast.success('Ürünler sepetinize eklendi.')
+      await navigateTo('/sepet')
+    } catch (e) {
+      toast.error(apiErrorInfo(e).message)
+    }
+  }
+
+  return { cart, select, add, reorder }
 }
