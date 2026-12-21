@@ -1,0 +1,69 @@
+rules_version = '2';
+
+// Yemeksepeti Klon — Firestore güvenlik kuralları
+// İlke: Kullanıcı yalnızca KENDİ verisine erişebilir.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    function validRating(r) {
+      return r is int && r >= 1 && r <= 5;
+    }
+
+    // users/{uid} — profil
+    match /users/{uid} {
+      allow read, write: if isOwner(uid);
+
+      // users/{uid}/addresses/{addressId}
+      match /addresses/{addressId} {
+        allow read, write: if isOwner(uid);
+      }
+
+      // users/{uid}/favorites/{restaurantId}
+      match /favorites/{restaurantId} {
+        allow read, write: if isOwner(uid);
+      }
+    }
+
+    // carts/{uid} — sepet (belge kimliği = kullanıcı kimliği)
+    match /carts/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    // orders/{orderId} — sipariş (userId alanı sahibi belirler)
+    match /orders/{orderId} {
+      allow read: if signedIn() && resource.data.userId == request.auth.uid;
+      allow create: if signedIn()
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.total is number
+        && request.resource.data.items.size() > 0;
+      // Kullanıcı yalnızca "değerlendirildi" bayrağını güncelleyebilir
+      allow update: if signedIn()
+        && resource.data.userId == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reviewed']);
+      allow delete: if false;
+    }
+
+    // reviews/{reviewId} — yorumlar
+    match /reviews/{reviewId} {
+      allow read: if signedIn() && resource.data.userId == request.auth.uid;
+      allow create: if signedIn()
+        && request.resource.data.userId == request.auth.uid
+        && validRating(request.resource.data.rating)
+        && request.resource.data.comment is string
+        && request.resource.data.comment.size() <= 500;
+      allow delete: if signedIn() && resource.data.userId == request.auth.uid;
+      allow update: if false;
+    }
+
+    // Diğer her şey kapalı
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
