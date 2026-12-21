@@ -6,7 +6,6 @@
 withDefaults(defineProps<{ compact?: boolean }>(), { compact: false })
 
 const catalog = useCatalogStore()
-await useAsyncData('footer-catalog', () => catalog.load().then(() => true))
 
 const featuredCities = computed(() => catalog.popularCities.slice(0, 4))
 const cityCuisines = computed(() => catalog.cuisines.slice(0, 8))
