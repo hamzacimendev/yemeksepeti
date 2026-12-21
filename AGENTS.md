@@ -31,6 +31,7 @@ Gerçek logo, fotoğraf ve metin kopyalanmaz; hedef sitenin API'lerine istek at�
 | Page | `pages/` | Rotaya karşılık gelir. Veriyi `useAsyncData` / `useFetch` (veya bunları saran composable'lar) ile çeker, organism'leri bir araya getirir. |
 
 **Bağımlılık yönü yalnızca yukarı doğrudur.** Atom → molecule, molecule → organism içe aktaramaz.
+Aynı katman içinde birleştirme serbesttir (ör. `MoleculesCartLine` içinde `MoleculesQuantitySelector`); yasak olan yalnızca alt katmanın üst katmanı içe aktarmasıdır.
 Yeni bileşen eklerken önce hangi katmana ait olduğuna karar ver; emin değilsen daha alt katmanı seç ve veriyi prop ile ver.
 
 ## 4. İsimlendirme
