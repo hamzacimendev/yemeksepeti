@@ -68,10 +68,11 @@ export function useRestaurantFilters(base: MaybeRefOrGetter<Partial<RestaurantQu
 
   function update(patch: Partial<RestaurantFilterState>) {
     const next = { ...state.value, page: 1, ...patch }
-    const query: LocationQueryRaw = { ...route.query }
+    const managed = ['siralama', 'mutfak', 'express', 'ucretsiz', 'kupon', 'fiyat', 'tur', 'sayfa']
+    // Bu composable'ın yönetmediği parametreler (ör. ?q, ?tip) korunur
+    const query: LocationQueryRaw = Object.fromEntries(Object.entries(route.query).filter(([k]) => !managed.includes(k)))
     const set = (key: string, value: string | undefined) => {
       if (value) query[key] = value
-      else delete query[key]
     }
     set('siralama', next.sort !== 'recommended' ? next.sort : undefined)
     set('mutfak', next.cuisines.join(',') || undefined)

@@ -44,7 +44,7 @@ export function useFormValidation<K extends string>(initial: Record<K, string>, 
   function reset(next?: Partial<Record<K, string>>) {
     Object.assign(values, { ...initial, ...next })
     submitted.value = false
-    for (const key of Object.keys(touched) as K[]) delete touched[key]
+    for (const key of Object.keys(touched) as K[]) touched[key] = false
   }
 
   return { values, errors, isValid, touch, validateAll, reset }

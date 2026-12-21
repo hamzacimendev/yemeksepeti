@@ -16,7 +16,8 @@
     "typecheck": "nuxt typecheck",
     "lint": "eslint .",
     "test": "vitest run",
-    "seed": "tsx server-api/scripts/generate-data.ts"
+    "seed": "tsx server-api/scripts/generate-data.ts",
+    "check": "nuxt typecheck && eslint . && vitest run"
   },
   "engines": {
     "node": ">=20"
