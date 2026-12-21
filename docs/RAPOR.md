@@ -1,6 +1,7 @@
 # Kısa Rapor — Yemeksepeti Klon
 
-**Ders:** Web Programlama · **Öğrenci:** Hamza Çimen · **Hedef site:** yemeksepeti.com · **Repo:** github.com/hamzacimendev/yemeksepeti
+**Ders:** Web Programlama · **Öğrenci:** Hamza Çimen · **Öğretmen:** Hüseyin Savran · **Hedef site:** yemeksepeti.com · 
+**Repo:** github.com/hamzacimendev/yemeksepeti
 
 ## 1. Özet
 
