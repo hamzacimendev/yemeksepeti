@@ -17,7 +17,8 @@
     "lint": "eslint .",
     "test": "vitest run",
     "seed": "tsx server-api/scripts/generate-data.ts",
-    "check": "nuxt typecheck && eslint . && vitest run"
+    "check": "nuxt typecheck && eslint . && vitest run",
+    "seed:firebase": "tsx --env-file=.env server-api/scripts/seed-firebase.ts"
   },
   "engines": {
     "node": ">=20"
