@@ -103,6 +103,14 @@ export default defineNuxtConfig({
     },
   },
 
+  vite: {
+    build: {
+      // Firestore SDK'sı tek başına ~590 kB'lık bir parçadır; dinamik import ile yalnızca
+      // Firebase yapılandırılmışsa indirilir (bkz. plugins/01.firebase.client.ts).
+      chunkSizeWarningLimit: 650,
+    },
+  },
+
   tailwindcss: {
     cssPath: false,
     configPath: 'tailwind.config.ts',
