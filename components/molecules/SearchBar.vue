@@ -32,7 +32,7 @@ function clear() {
       type="search"
       :placeholder="placeholder"
       :aria-label="placeholder"
-      class="h-full min-w-0 flex-1 bg-transparent text-sm text-ink outline-none placeholder:text-ink-muted [&::-webkit-search-cancel-button]:hidden"
+      class="h-full min-w-0 flex-1 bg-transparent text-sm text-ink outline-none placeholder:text-ink-muted focus-visible:ring-0 focus-visible:ring-offset-0 [&::-webkit-search-cancel-button]:hidden"
       @focus="emit('focus')"
     >
     <button v-if="model" type="button" aria-label="Temizle" class="text-ink-muted hover:text-ink" @click="clear">

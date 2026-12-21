@@ -15,12 +15,13 @@ const loading = ref(true)
 const reviewOpen = ref(false)
 const now = ref(Date.now())
 
+let timer: ReturnType<typeof setInterval> | undefined
 onMounted(async () => {
+  timer = setInterval(() => (now.value = Date.now()), 20000)
   order.value = await orders.get(String(route.params.id)).catch(() => null)
   loading.value = false
-  const t = setInterval(() => (now.value = Date.now()), 20000)
-  onBeforeUnmount(() => clearInterval(t))
 })
+onBeforeUnmount(() => clearInterval(timer))
 
 // Değerlendirme yapıldıktan sonra store'daki güncel sipariş yansısın
 watch(
