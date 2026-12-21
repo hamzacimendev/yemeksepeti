@@ -298,7 +298,7 @@ restaurantSeeds.forEach((seed, ri) => {
     city: seed.city,
     district: seed.district,
     image: `/img/restaurants/${seed.slug}.svg`,
-    logo: brand ? brand.logo : `/img/logos/${seed.slug}.svg`,
+    logo: brand ? `/img/logos/${brand.slug}.svg` : `/img/logos/${seed.slug}.svg`,
     rating,
     ratingCount: pick([100, 500, 1000, 2000, 3000, 4000, 5000, 10000, 15000, 25000, 35000]),
     priceLevel: seed.priceLevel,
