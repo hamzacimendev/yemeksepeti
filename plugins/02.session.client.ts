@@ -3,7 +3,8 @@
  * kullanıcı değiştikçe favorileri, adresleri ve bulut sepetini senkronize eder.
  *
  * Hidrasyon güvenliği: SSR ile gelen sayfalarda tarayıcıya özgü durum (localStorage sepeti,
- * oturum) ancak uygulama bağlandıktan (app:mounted) SONRA yüklenir; böylece sunucu HTML'i ile
+ * oturum) ancak hidrasyon tamamen bittikten (onNuxtReady) SONRA yüklenir; app.vue async olduğu için
+ * app:mounted anı hidrasyonun bitişini garanti etmez (Suspense). Böylece sunucu HTML'i ile
  * ilk istemci render'ı birebir aynı olur. CSR (ssr: false) sayfalarda hidrasyon olmadığından
  * hemen yüklenir — middleware'ler oturumu bekleyebilsin diye.
  */
@@ -33,6 +34,6 @@ export default defineNuxtPlugin((nuxtApp) => {
     auth.init()
   }
 
-  if (nuxtApp.payload.serverRendered) nuxtApp.hook('app:mounted', start)
+  if (nuxtApp.payload.serverRendered) onNuxtReady(start)
   else start()
 })
